@@ -2,7 +2,7 @@
   "project": "Green Reciprocity (original GR)",
   "version": "0.1.1",
   "date": "2026-12-11",
-  "created_utc": "2026-12-11T07:50:18.809741+00:00",
+  "created_utc": "2026-12-11T07:56:56.912711+00:00",
   "license": "MIT",
   "manifest_scope": "All payload files except MANIFEST.json and SHA256SUMS",
   "manuscript": {
@@ -110,8 +110,8 @@
       "bytes": 1119
     },
     "paper/GR_SIIMS.pdf": {
-      "sha256": "8002c7cdeeead2bac3e97cef4a8657b5cf80f0bd495628a7624824514745efb7",
-      "bytes": 5928166
+      "sha256": "40d7e10f9a831146e99f1bdf25265eb14446d3cffe34018523e94e38cd499765",
+      "bytes": 5928325
     },
     "paper/README.md": {
       "sha256": "3b8066366cf86b57ba2ecf9c0cffec7de6e7acd9928693e367b9823806c7135b",
@@ -158,8 +158,8 @@
       "bytes": 1672
     },
     "paper/latex/papers/introduction.tex": {
-      "sha256": "8c16374745cbb6916470ec299c1cd92e29ae162bb7ad02b9e4a0268828d96879",
-      "bytes": 9870
+      "sha256": "8d8ce392f84bb0217ff4671ef7bc0f01f508607669893c71717a2b7621a60632",
+      "bytes": 9982
     },
     "paper/latex/papers/model_motivation.tex": {
       "sha256": "1f259205e33040f48ad8257638f67f59a2074fcf63679e3e46d1bba27b98e5fa",
@@ -206,8 +206,8 @@
       "bytes": 1224839
     },
     "paper/provenance.json": {
-      "sha256": "b2b0b9ca5e87707ef07fc1aad4fa184ef6abf271d5c23e122b28fa3988efc402",
-      "bytes": 3032
+      "sha256": "dfc9e3c890eda75b69de4bf0ab7e95995694845cc83b1400de795dc93c89612f",
+      "bytes": 2834
     },
     "pyproject.toml": {
       "sha256": "176bef9785e73a60343e2552cdae2e455ddbccaaf953a106e9a56bbee9a01deb",

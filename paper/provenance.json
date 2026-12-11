@@ -1,10 +1,10 @@
 {
-  "manuscript_revision": "Remove visible semicolons from manuscript prose, captions and appendices through sentence breaks, conjunctions and commas. Use equivalent comma notation for two smooth vector-field spaces. Preserve mathematical content, qualifications, citations, all numbers, and the verified Table 1 CD/HD scale and two-decimal formatting.",
-  "manuscript_manifest_sha256": "4a096775635535e7600f5622b563b96b838f955a7ae9ffa19753d6e8fb3b2032",
-  "source_integration_record": "sessions/2026-12-11-no-semicolons/state.json",
+  "manuscript_revision": "Add the public GR implementation and benchmark repository URL to the introduction. Scientific content and results are unchanged.",
+  "manuscript_manifest_sha256": "e6fdcba5ff4f115670c34581a859d7b98a0c2d34947f2c98615389bae2b44ad5",
+  "source_integration_record": "sessions/2026-12-11-github-link/state.json",
   "pdf_pages": 24,
   "files": {
-    "GR_SIIMS.pdf": "8002c7cdeeead2bac3e97cef4a8657b5cf80f0bd495628a7624824514745efb7",
+    "GR_SIIMS.pdf": "40d7e10f9a831146e99f1bdf25265eb14446d3cffe34018523e94e38cd499765",
     "latex/figures/analytic_reconstruction.pdf": "6ca64943a1edb3ee6eab108eb9760add7e12c3c3d167cb948c6a428804504faa",
     "latex/figures/qualitative_abc.pdf": "48beda8113e0f4b8ea4c7ca46e4d7c07d10f1d4d020f4538920ef1db747f620f",
     "latex/figures/qualitative_famous.pdf": "ae41939f9695d0e45526100ca7ed5107e4273812e2ce9b635f51c07d7624ecce",
@@ -15,7 +15,7 @@
     "latex/papers/experimental_protocol.tex": "cdefab04242a00ebc0e955dd21396cbf3074f7aa3370431738b2d90b85df7c3d",
     "latex/papers/experiments.tex": "83cef2a35f764d1249c469ec4d4db18758dad710ab4f34043de9baeba9b80b73",
     "latex/papers/implementation_details.tex": "8b86fd6b5487ce32aa431bf1983828036290778aee5850908fe2d71fb95391af",
-    "latex/papers/introduction.tex": "8c16374745cbb6916470ec299c1cd92e29ae162bb7ad02b9e4a0268828d96879",
+    "latex/papers/introduction.tex": "8d8ce392f84bb0217ff4671ef7bc0f01f508607669893c71717a2b7621a60632",
     "latex/papers/model_motivation.tex": "1f259205e33040f48ad8257638f67f59a2074fcf63679e3e46d1bba27b98e5fa",
     "latex/papers/qualitative.tex": "daa0b2d67ad858414caf72cb83daac40db7560c77dd79dc071e19302cc74f233",
     "latex/papers/theory.tex": "0591353cf148307b57442644b1a0869ac1540da1ecedc747cb06e38dd6b5c96f",
