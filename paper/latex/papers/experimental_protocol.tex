@@ -1,0 +1,41 @@
+\section{Experimental protocol and cohort construction}
+\label{app:experimental-protocol}
+
+\subsection{Fixed configurations and reconstruction}
+GR uses 64 anchor probes, a hierarchical backend, and at most 60 LSQR
+iterations. The frozen G3R schedule uses 10 steepest-descent and 20
+conjugate-gradient iterations with degree-two polynomial test functions.
+The settings and coordinate normalizations are retained in the accompanying
+numerical records and kept fixed across models and perturbation levels.
+The same screened Poisson reconstruction method~\cite{ScreenedPoisson2013},
+with depth 10 and point weight 2, follows each predicted normal field.
+
+These are fixed benchmark configurations. Reference-guided per-model tuning
+is not substituted for the reported runs. The numerical archive retains the
+settings, coordinate normalizations, original evaluation records, and the
+method subset used in the current comparison.
+
+\subsection{Multi-dataset cohort and sampling}
+The historical collection contains 222 models from ABC~\cite{Koch2019ABC},
+FAMOUS as distributed with Points2Surf~\cite{Erler2020Points2Surf}, and
+Thingi10K~\cite{Zhou2016Thingi10K}.
+The reference meshes use the processed Points2Surf distribution.
+A closed-surface and sampled-nesting compatibility screen retains 202 models.
+This is a reference-compatibility proxy. It does not certify absence of
+self-intersections or all geometric assumptions of the continuum analysis.
+Of the 18 designated development models, 15 belong to this 202-model pool.
+Removing those 15 gives the primary cohort of 187 models: 86 ABC, 10 FAMOUS,
+and 91 Thingi10K. The remaining three development models were already outside
+the compatible pool. Selection of this primary cohort does not use the
+compared quality scores. The collection is retrospective: its models and
+historical outputs were available during earlier development. Excluding
+these development models does not make the collection a blind test.
+
+Each model provides a clean cloud of 50,000 points and a paired noisy cloud
+with isotropic Gaussian perturbations of standard deviation $0.005D$.
+The multi-dataset comparison therefore contains 374 clouds and 748
+method--cloud observations for each of orientation and reconstruction.
+These observations involve 187 distinct models. The fixed configurations
+are used without reference-guided per-model tuning. Point-normal references
+for noisy clouds retain the original surface correspondence.
+

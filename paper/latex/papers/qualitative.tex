@@ -1,0 +1,51 @@
+\paragraph{Selected reconstructed surfaces}
+
+\Cref{fig:qualitative-abc,fig:qualitative-famous}
+show two clean-input examples each from ABC and FAMOUS. These four examples were
+selected retrospectively for high GR reconstruction quality and visible
+geometric variety, using the archived scores and reference surfaces.
+This favorable selection is distinct from the score-independent construction
+of the primary cohort. The clean-input results in
+\cref{tab:empirical-clean}
+cover all 187 models and remain the basis for aggregate clean-input comparisons.
+The figures use the same
+50,000-point inputs, fixed defaults, reconstruction settings, and minimal
+cleanup protocol as the multi-dataset comparison. All three surfaces within a row
+share the camera, scale, material, and lighting, with no geometric editing
+for display.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/qualitative_abc.pdf}
+\caption{Selected favorable GR examples from ABC.
+Selection is retrospective and does not represent
+the full cohort. Each method uses 50,000 clean points followed by the same
+screened Poisson reconstruction (depth 10, point weight 2). Views and display
+settings are shared within each row. Columns show the reference, G3R, and GR.
+The archived surface metrics follow
+the main comparison's minimal cleanup. CD is the
+unsquared bidirectional mean point-to-triangle distance.}
+\label{fig:qualitative-abc}
+\end{figure}
+
+The ABC examples retain the main part geometry and openings under GR,
+although small-scale surface irregularities remain. The hand example
+in \cref{fig:qualitative-famous} shows closer agreement with the reference
+at the wrist under GR. More pronounced irregularities are visible there
+for G3R. The horse example shows relatively close results
+across methods.
+These selected views illustrate the recorded clean-input behavior. They
+do not establish robustness under corrupted inputs or verify the
+continuous identifiability and stability statements.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/qualitative_famous.pdf}
+\caption{Selected favorable GR examples from FAMOUS.
+These are retrospectively selected clean-input cases, rather than a
+representative sample. Columns, the common reconstruction and display
+protocol, and metric definitions are as in \cref{fig:qualitative-abc}.
+The upper row shows a visible local difference at the wrist. The lower-row
+reconstructions are comparatively close across methods.}
+\label{fig:qualitative-famous}
+\end{figure}

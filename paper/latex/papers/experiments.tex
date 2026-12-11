@@ -1,0 +1,108 @@
+\section{Empirical evaluation of the finite implementation}
+\label{sec:empirical}
+
+We compare the finite GR implementation with G3R on analytic surfaces and a
+retrospective multi-dataset collection, using fixed, method-specific benchmark
+settings. The point-cloud solver approximates the continuous model through
+softened kernels, empirical quadrature, finite probes, and numerical penalties.
+The empirical results concern this finite implementation. Consistency with the
+continuous full-probe model and stability uniformly over point clouds require
+separate analysis.
+
+The fixed configurations, reconstruction settings, and multi-dataset cohort
+construction are described in \cref{app:experimental-protocol}.
+
+\Needspace{8\baselineskip}
+For predicted unit normals $\widehat n_i$ and corresponding reference unit
+normals $n_i$, the percentage of correctly oriented normals is
+\begin{equation}\label{eq:empirical-pco}
+ \mathrm{PCO}=\frac{100}{N}\sum_{i=1}^{N}
+ \mathbf{1}_{\{\widehat n_i\cdot n_i>0\}}.
+\end{equation}
+The indicator is set to zero for invalid predictions. No reference-dependent
+global sign correction is applied.
+
+Let $\widehat S$ and $S$ denote the reconstructed and reference triangle meshes,
+and define $d(z,M)=\inf_{w\in M}\|z-w\|_2$. With independent area-uniform samples
+$x_i\in\widehat S$ and $y_j\in S$, the reported surface distance is
+\begin{equation}\label{eq:empirical-cd}
+ \mathrm{CD}(\widehat S,S)=\frac12\left[
+ \frac1K\sum_{i=1}^{K}d(x_i,S)
+ +\frac1K\sum_{j=1}^{K}d(y_j,\widehat S)\right],
+ \qquad K=200{,}000.
+\end{equation}
+This is a Monte Carlo estimate of the area-averaged bidirectional
+\emph{unsquared} point-to-surface distance. Each query uses the nearest
+triangle on the complete opposite mesh. We report $10^4\mathrm{CD}/D$ in
+\cref{tab:analytic-surfaces} and $10^3\mathrm{CD}/D$ in
+\cref{tab:empirical-clean}, where
+$D=\|b_{\max}(S)-b_{\min}(S)\|_2$ and $b_{\max},b_{\min}$ are the
+coordinatewise extrema of the reference vertices.
+
+To measure localized surface deviations, we also estimate the Hausdorff distance
+\begin{equation}\label{eq:empirical-hd}
+ \mathrm{HD}(\widehat S,S)=\max\left\{
+ \sup_{x\in\widehat S}d(x,S),\;\sup_{y\in S}d(y,\widehat S)\right\}.
+\end{equation}
+Using the same $K$ samples per direction as in \cref{eq:empirical-cd},
+the reported estimate is
+\begin{equation}\label{eq:empirical-hd-sampled}
+ \mathrm{HD}_K(\widehat S,S)=\max\left\{
+ \max_{1\leq i\leq K}d(x_i,S),\;\max_{1\leq j\leq K}d(y_j,\widehat S)\right\}.
+\end{equation}
+This finite-sample maximum is a lower bound on the continuous mesh Hausdorff
+distance. Using the same reference length $D$, we report
+$10^4\mathrm{HD}_K/D$ in \cref{tab:analytic-surfaces} and
+$10^3\mathrm{HD}_K/D$ in \cref{tab:empirical-clean}.
+
+Mesh evaluation removes only triangles with repeated vertex indices or
+exactly zero float64 cross products and uses a scaled area computation
+to retain positive-area triangles. This minimal cleanup preserves vertex
+positions and predicted normals.
+
+\input{papers/analytic_experiments.tex}
+\FloatBarrier
+
+\subsection{Multi-dataset comparison}\label{sec:multi-dataset}
+The multi-dataset comparison uses 187 reference-compatible models excluding
+designated development models: 86 ABC, 10 FAMOUS, and 91 Thingi10K.
+Clean and paired noisy inputs contain 50,000 points per cloud. The noise
+standard deviation is $0.005D$. Comparing both methods on these 374 clouds
+gives 748 method--cloud observations for each of orientation and reconstruction
+(\cref{app:experimental-protocol}).
+\input{tables/empirical_clean.tex}
+\Cref{tab:empirical-clean} reports clean inputs,
+with metrics grouped by dataset and methods in columns.
+Each dataset mean gives equal weight to its models. The overall mean gives
+equal weight to all 187 models, rather than to the three datasets.
+Boldface marks the better value in each row.
+GR has higher aggregate clean PCO and lower aggregate clean normalized
+surface distance than G3R. For the paired noisy inputs, GR's mean PCO
+decreases from 97.53\% to 81.62\%, compared with 84.10\% for G3R.
+Its mean normalized surface distance is $0.002847$, compared with
+$0.003354$ for G3R. Thus G3R retains higher orientation accuracy under
+this noise level, while GR gives the lower mean surface distance.
+GR also has the lower mean sampled Hausdorff distance: the overall means of
+$10^3\mathrm{HD}_K/D$ are $14.877$ for GR and $23.307$ for G3R on clean
+inputs, and $33.976$ and $48.553$, respectively, on noisy inputs.
+These are descriptive comparisons under the specified configurations
+and perturbation level.
+
+The historical strict evaluator rejected 303 of the 748 reconstructions in
+this two-method comparison. All original rejection records are preserved.
+All 748 reconstructions are evaluable under the minimal cleanup protocol
+defined above. The surface-quality blocks in \cref{tab:empirical-clean}
+use this protocol. Improved evaluability is not an improvement of the
+orientation algorithm. The accompanying numerical records retain the
+conditional historical strict metrics and all dataset-level summaries.
+Those strict metrics use different valid-model subsets and do not form
+a common complete cohort.
+
+The empirical distributions retain poor cases rather than removing them after
+observing their scores. Even on clean data, 10 of 187 GR models have PCO below
+90\%. On noisy data the corresponding count is 165. Execution completion and
+valid mesh metrics therefore do not imply high orientation accuracy.
+
+\FloatBarrier
+\input{papers/qualitative.tex}
+\FloatBarrier

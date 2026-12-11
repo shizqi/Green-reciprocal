@@ -1,0 +1,35 @@
+\section{Finite weights and stopping rule}\label{app:implementation}
+
+For completeness, the graph in \eqref{eq:finite_objective} is the undirected
+union of $k$-nearest-neighbor edges in normalized coordinates, with duplicate
+edges removed. For an edge $e=(i,j)$ let $\ell_e=|x_i-x_j|$,
+$h=\max(\operatorname{median}_e\ell_e,10^{-12})$, and
+$w_e=\exp[-(\ell_e/h)^2]$. Then
+$(L_Wq)_e=\sqrt{w_e}(q_i-q_j)$ and
+$\deg_i=\sum_{e\ni i}w_e$.
+
+Let $T_B$ and $T_C$ denote the squared Frobenius norms of the Gauss and
+stacked reciprocity blocks as estimated by the backend's column-moment
+routines. These routines use the same near/far approximation as the
+hierarchical operator. Negative values in the estimated reciprocity
+diagonal are clamped to zero. With the dimensionless multipliers
+$\alpha=1$, $\beta=5$, and $r=10^{-8}$, the weights are
+\[
+ \lambda_r=\frac{\alpha T_B}{\max(T_C,10^{-30})},\qquad
+ T_P=T_B+\lambda_rT_C,\qquad
+ \lambda_g=\frac{\beta T_P}{\max(3\sum_i\deg_i,10^{-30})},\qquad
+ \lambda_0=\frac{rT_P}{3N}.
+\]
+For each point index $j$ and Cartesian component $a$, the variable scaling
+is $s_{ja}=[\max(\widehat d_{ja},10^{-30})]^{-1/2}$, where
+$\widehat d_{ja}$ is the estimated diagonal of the complete normal matrix.
+Let $\mathsf A z-d$ denote the resulting scaled stacked residual.
+The stopping diagnostic is
+\[
+ \frac{\|\mathsf A^{\mathsf T}(\mathsf A z-d)\|_2}
+ {\max(\|\mathsf A^{\mathsf T}d\|_2,10^{-30})}.
+\]
+It is checked every 20 iterations and at the final iterate, with tolerance
+$2\times10^{-6}$ and a 60-iteration cap.
+Reaching the cap does not certify that this tolerance was attained.
+This stopping diagnostic measures the finite solver residual.

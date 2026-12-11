@@ -1,0 +1,8 @@
+# Release-check environment: Python 3.10, Linux, CUDA 12.6.
+# Install the desired PyTorch wheel first. This file constrains optional packages
+# only when requested; it does not install them on CPU-only setups.
+numpy==1.26.4
+scipy==1.15.2
+torch==2.7.0
+numba==0.59.1
+triton==3.3.0

@@ -1,0 +1,13 @@
+{
+  "backend": "cached",
+  "device": "cpu",
+  "m": 16,
+  "probe_kind": "anchors",
+  "c": 0.35,
+  "alpha": 1.0,
+  "beta": 0.1,
+  "k": 4,
+  "ridge": 1e-8,
+  "maxiter": 60,
+  "tol": 2e-6
+}

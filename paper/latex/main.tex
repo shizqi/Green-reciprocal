@@ -1,0 +1,71 @@
+\documentclass[review,onefignum,onetabnum]{siamonline250211}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{graphicx,booktabs,multirow,array}
+\usepackage{needspace,placeins}
+\usepackage[nopatch=eqnum]{microtype}
+\setlength{\emergencystretch}{2em}
+% Fit the class's two-line header in TeX Live 2022 without shifting the text.
+\setlength{\headheight}{14pt}
+\addtolength{\headsep}{-4pt}
+
+\headers{Green Reciprocity: Modeling, Identifiability, and Stability}{Zuoqiang Shi}
+\title{Green Reciprocity for Normal Orientation:\\Modeling, Identifiability, and Stability}
+\author{Zuoqiang Shi\thanks{Yau Mathematical Sciences Center,
+Tsinghua University, Beijing, China, and Yanqi Lake Beijing Institute of
+Mathematical Sciences and Applications, Beijing, China
+(\email{zqshi@tsinghua.edu.cn}).}}
+\hypersetup{pdftitle={Green Reciprocity for Normal Orientation: Modeling, Identifiability, and Stability},
+ pdfauthor={Zuoqiang Shi},pdfkeywords={Green reciprocity, normal orientation, identifiability, Sobolev stability}}
+
+\newcommand{\R}{\mathbb R}
+\newcommand{\ds}{\operatorname{div}_{\Sigma}}
+\newcommand{\grad}{\nabla_{\Sigma}}
+\newcommand{\ran}{\operatorname{Ran}}
+\newcommand{\pv}{\operatorname{p.v.}}
+\newcommand{\D}{\mathcal D}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We formulate global normal orientation as a continuous linear inverse
+problem combining the Gauss formula with weak Green reciprocity. The
+unknown is an unconstrained vector field on a smooth embedded boundary.
+For a bounded, locally one-sided smooth domain with finitely many boundary
+components, we prove that the unique smooth solution is its outward unit
+normal. If the region tree has maximum nesting depth $L$, then $L+3$
+fixed second-argument probe families suffice, each retaining all smooth
+tests in the first argument. Threshold traces recover the normal
+coefficient layer by layer, and coordinate traces determine the tangential
+field. The resulting reconstruction characterizes exactly compatible
+perturbations and yields coercivity in a Sobolev graph space. Finite-family
+and weighted full-data least squares consequently have unique solutions
+with geometry-dependent Lipschitz bounds. We develop a point-cloud orientation
+algorithm as a discrete approximation of this model, using hierarchical
+kernel evaluation and scaled LSQR. Comparisons with G3R on analytic surfaces
+and retrospective datasets assess orientation and reconstruction on clean
+inputs and quantify the loss of accuracy under Gaussian noise.
+\end{abstract}
+
+\begin{keywords}
+normal orientation, surface reconstruction, Green reciprocity, layer
+potentials, identifiability, least squares, Sobolev stability
+\end{keywords}
+\begin{MSCcodes}
+31B10, 45Q05, 65R20, 65D18
+\end{MSCcodes}
+
+\input{papers/introduction.tex}
+\input{papers/model_motivation.tex}
+\input{papers/theory.tex}
+\input{papers/approximation.tex}
+\input{papers/experiments.tex}
+\input{papers/discussion.tex}
+
+\appendix
+\input{papers/implementation_details.tex}
+\input{papers/experimental_protocol.tex}
+
+\FloatBarrier
+\bibliographystyle{siamplain}
+\bibliography{references}
+\end{document}

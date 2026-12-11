@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, cite the accompanying manuscript."
+type: software
+title: "Green Reciprocity (GR) point-cloud normal orientation"
+version: 0.1.1
+license: MIT
+repository-code: "https://github.com/shizqi/Green-reciprocal"
+authors:
+  - family-names: Shi
+    given-names: Zuoqiang
+preferred-citation:
+  type: unpublished
+  title: "Green Reciprocity for Normal Orientation: Modeling, Identifiability, and Stability"
+  authors:
+    - family-names: Shi
+      given-names: Zuoqiang
+  year: 2026
+  notes: "Manuscript; no publication DOI is assigned in this release."

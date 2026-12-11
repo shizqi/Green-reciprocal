@@ -1,0 +1,285 @@
+{
+  "project": "Green Reciprocity (original GR)",
+  "version": "0.1.1",
+  "date": "2026-12-11",
+  "created_utc": "2026-12-11T07:50:18.809741+00:00",
+  "license": "MIT",
+  "manifest_scope": "All payload files except MANIFEST.json and SHA256SUMS",
+  "manuscript": {
+    "pdf_pages": 24,
+    "main_records": 748,
+    "analytic_results": 18,
+    "methods": [
+      "G3R",
+      "GR"
+    ],
+    "metrics": [
+      "PCO",
+      "CD",
+      "HD_K",
+      "analytic mean angle"
+    ]
+  },
+  "payload_files": {
+    ".github/workflows/tests.yml": {
+      "sha256": "a2e560bff755741b583608efff786b10c72f8754fcf8fd961e8ecdbaa3a9b421",
+      "bytes": 828
+    },
+    ".gitignore": {
+      "sha256": "b7f2829759bd600d76763fc619c1092831d3921b5598a34216c345d079a3fd93",
+      "bytes": 126
+    },
+    "CHANGELOG.md": {
+      "sha256": "c1d55ab4ed03f08969355d2279eae457d27df7011a021f949137210b6ed7f71b",
+      "bytes": 829
+    },
+    "CITATION.cff": {
+      "sha256": "09e5d4e14e5e709459455eaee3bb01b1b7a21934aa7a90536b45c631cf18e870",
+      "bytes": 592
+    },
+    "LICENSE": {
+      "sha256": "009f815c6efac462522cf67615d3655038f769bdec396b1203fffd0f8dd2b07f",
+      "bytes": 1069
+    },
+    "MANIFEST.in": {
+      "sha256": "3be69524a6f863ee79d120f21d3a6f06a586482a6bb452263029e95ca11296cc",
+      "bytes": 316
+    },
+    "README.md": {
+      "sha256": "659833413056f99e2a4d3f7d8d0c20be7ff7555d0477b2bd6f556d3ad8e73086",
+      "bytes": 8653
+    },
+    "benchmarks/analytic_per_configuration.csv": {
+      "sha256": "3348c7f00a3d5aaa2df2de58b871940da78b3081365978f32c5475d6ae8f6600",
+      "bytes": 4764
+    },
+    "benchmarks/archived_summary.csv": {
+      "sha256": "8eea3ccde8d867222a0dcf042dfbf7e6363784b49828ad5986e001839397a0b9",
+      "bytes": 1449
+    },
+    "benchmarks/input_manifest.csv": {
+      "sha256": "58bff0476deb1235ab7ff8043ac030cd8f5399eef20eac3f6be96ec394a2fff7",
+      "bytes": 114701
+    },
+    "benchmarks/main_per_model.csv": {
+      "sha256": "973cfc51b8fc453d2d69450accb6f87cd470ee0ba9ad92aadd58809574c40b98",
+      "bytes": 173238
+    },
+    "benchmarks/provenance.json": {
+      "sha256": "2949f0374cc35da4b589d4a60ef38fd9b9486cb270a2e19098f4cf86536a5b54",
+      "bytes": 2037
+    },
+    "constraints-tested.txt": {
+      "sha256": "60cf9e69cfde36ec35e0babde5eab8139b437f6a1db7e4d70b356094c6c5f974",
+      "bytes": 279
+    },
+    "docs/algorithm.md": {
+      "sha256": "f7c2fc8b76332eaf36aa3eccd24b4db657a3b15872b4218c510e6f6e100bba03",
+      "bytes": 4302
+    },
+    "docs/benchmark.md": {
+      "sha256": "017e71c78e82db4b2520c652f3883465212c497e32a70ebb1cab5384c1e62d1d",
+      "bytes": 5616
+    },
+    "docs/source_provenance.json": {
+      "sha256": "65511c4e57859dbd7a9910bdd111e3e1e38fb0911f5362de5a1bb1e49ffb7355",
+      "bytes": 1819
+    },
+    "docs/third_party.md": {
+      "sha256": "5d172fd383d9b7161b7fb24943566d9bdd227f908fad2281bc8f42dfcd61e650",
+      "bytes": 1708
+    },
+    "docs/usage_zh.md": {
+      "sha256": "26594e1a4071d5d22f5101fb9446dc1014083230471d7f3dc372085519b01f49",
+      "bytes": 3436
+    },
+    "docs/validation.json": {
+      "sha256": "071ca8499562b8bbc19e944d778f1f94a951484dd791224db1a7ba810d42b037",
+      "bytes": 1075
+    },
+    "docs/validation.md": {
+      "sha256": "c0147334ae9733777a931bd60e8940c1e3a4e0c9e0e821f5a78398eed5ca2296",
+      "bytes": 2730
+    },
+    "docs/validation_0_1_0.json": {
+      "sha256": "5cc4e4da42b50490d9f59c07b4364bd0134d1a92a3c1885de3ef5b25c01650f5",
+      "bytes": 2679
+    },
+    "examples/make_sphere.py": {
+      "sha256": "e497b8d618e78ae9aa46a9098379bb4ce37b51803ac54f75baa2351f9706fa9e",
+      "bytes": 1119
+    },
+    "paper/GR_SIIMS.pdf": {
+      "sha256": "8002c7cdeeead2bac3e97cef4a8657b5cf80f0bd495628a7624824514745efb7",
+      "bytes": 5928166
+    },
+    "paper/README.md": {
+      "sha256": "3b8066366cf86b57ba2ecf9c0cffec7de6e7acd9928693e367b9823806c7135b",
+      "bytes": 1794
+    },
+    "paper/latex/figures/analytic_reconstruction.pdf": {
+      "sha256": "6ca64943a1edb3ee6eab108eb9760add7e12c3c3d167cb948c6a428804504faa",
+      "bytes": 1362945
+    },
+    "paper/latex/figures/qualitative_abc.pdf": {
+      "sha256": "48beda8113e0f4b8ea4c7ca46e4d7c07d10f1d4d020f4538920ef1db747f620f",
+      "bytes": 2097523
+    },
+    "paper/latex/figures/qualitative_famous.pdf": {
+      "sha256": "ae41939f9695d0e45526100ca7ed5107e4273812e2ce9b635f51c07d7624ecce",
+      "bytes": 2009017
+    },
+    "paper/latex/main.tex": {
+      "sha256": "d8d4af8ce5876d706cfa02657bac89196e34c4edae357b68f580cad45fca2846",
+      "bytes": 3101
+    },
+    "paper/latex/papers/analytic_experiments.tex": {
+      "sha256": "f8011cdc8796732ce64ca8b6c336502d22cb94c7c21d3210a754b6bf2b8d9f18",
+      "bytes": 4871
+    },
+    "paper/latex/papers/approximation.tex": {
+      "sha256": "634d88623266c77a0d0ce26d01e3a0054130336f402f87c70a5e52317247668a",
+      "bytes": 3862
+    },
+    "paper/latex/papers/discussion.tex": {
+      "sha256": "e80bab489dae04a7af339f3fc9dfb8d4873d4b824b78b51138fd19d2826febaa",
+      "bytes": 2627
+    },
+    "paper/latex/papers/experimental_protocol.tex": {
+      "sha256": "cdefab04242a00ebc0e955dd21396cbf3074f7aa3370431738b2d90b85df7c3d",
+      "bytes": 2454
+    },
+    "paper/latex/papers/experiments.tex": {
+      "sha256": "83cef2a35f764d1249c469ec4d4db18758dad710ab4f34043de9baeba9b80b73",
+      "bytes": 5530
+    },
+    "paper/latex/papers/implementation_details.tex": {
+      "sha256": "8b86fd6b5487ce32aa431bf1983828036290778aee5850908fe2d71fb95391af",
+      "bytes": 1672
+    },
+    "paper/latex/papers/introduction.tex": {
+      "sha256": "8c16374745cbb6916470ec299c1cd92e29ae162bb7ad02b9e4a0268828d96879",
+      "bytes": 9870
+    },
+    "paper/latex/papers/model_motivation.tex": {
+      "sha256": "1f259205e33040f48ad8257638f67f59a2074fcf63679e3e46d1bba27b98e5fa",
+      "bytes": 7041
+    },
+    "paper/latex/papers/qualitative.tex": {
+      "sha256": "daa0b2d67ad858414caf72cb83daac40db7560c77dd79dc071e19302cc74f233",
+      "bytes": 2524
+    },
+    "paper/latex/papers/theory.tex": {
+      "sha256": "0591353cf148307b57442644b1a0869ac1540da1ecedc747cb06e38dd6b5c96f",
+      "bytes": 20850
+    },
+    "paper/latex/references.bib": {
+      "sha256": "7d5d40e64806ee113c482a84d64656b3219258a6cd87c34ea4e466c855d56699",
+      "bytes": 13504
+    },
+    "paper/latex/siamonline250211.cls": {
+      "sha256": "1592e0ba520271156c7260b5f1424ad76d3cf591f2bf743d86eddcb4391a7e0c",
+      "bytes": 78041
+    },
+    "paper/latex/siamplain.bst": {
+      "sha256": "a5df7c482dc7d4459f08b91c28437c3779284dcd82591acf1c977de7508ac6c7",
+      "bytes": 20596
+    },
+    "paper/latex/tables/analytic_surfaces.tex": {
+      "sha256": "b89a73bcb687bd8525d8988e23010b761514faa97970a0c807ea9e7ea739e5de",
+      "bytes": 2218
+    },
+    "paper/latex/tables/empirical_clean.tex": {
+      "sha256": "43c1a97d81a0c72ec067563d5bf77afa99955380ed0a10a739ecd1d60fc5db3e",
+      "bytes": 1513
+    },
+    "paper/latex/template-support/README.md": {
+      "sha256": "0c1808f1e4c28b0dd08d219c3977962406871efe85fe4a6e3f8546d06f9261a6",
+      "bytes": 1012
+    },
+    "paper/latex/template-support/siamonline_220329_mirror.zip": {
+      "sha256": "362e48e0bfcd8b06896a6d4781d0aa763ba6a970d283a7d03334b8ec326ffa5a",
+      "bytes": 1236301
+    },
+    "paper/latex/template-support/siamonline_250211_mirror.zip": {
+      "sha256": "f9b21d905ab52cf92ea87176e71d6509a575434e5a7d48e3f6e8ad906f97d69f",
+      "bytes": 1224839
+    },
+    "paper/provenance.json": {
+      "sha256": "b2b0b9ca5e87707ef07fc1aad4fa184ef6abf271d5c23e122b28fa3988efc402",
+      "bytes": 3032
+    },
+    "pyproject.toml": {
+      "sha256": "176bef9785e73a60343e2552cdae2e455ddbccaaf953a106e9a56bbee9a01deb",
+      "bytes": 931
+    },
+    "scripts/build_paper_tables.py": {
+      "sha256": "876ed654c573ce72cc3d25553838a9282b13b1ff8c5c78c24e1be2b9994e75ca",
+      "bytes": 5663
+    },
+    "scripts/check_gpu.py": {
+      "sha256": "da9878742ad82316700944ecd4d7761cefa9de7ce60ad134ade96475d3b863f7",
+      "bytes": 2250
+    },
+    "scripts/evaluate_orientation.py": {
+      "sha256": "ff4cce6d2ffbce91b4a454826073fa068e73f27db1d5bb54b80680aefc268f0e",
+      "bytes": 1729
+    },
+    "scripts/summarize_benchmark.py": {
+      "sha256": "cba0109be8a54d163c78aea7e6df45abdd91f282e113ce51a935aae79883806a",
+      "bytes": 5248
+    },
+    "src/green_reciprocity/__init__.py": {
+      "sha256": "0fb11c141339e53f3bc08e1429ae37bdd97dbb877712346d752fe7ad2bc1994c",
+      "bytes": 129
+    },
+    "src/green_reciprocity/__main__.py": {
+      "sha256": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
+      "bytes": 61
+    },
+    "src/green_reciprocity/cli.py": {
+      "sha256": "8fba18f636247983047e0901b25960e1f8bb592fd75c0a32cc0f94b4aef9a780",
+      "bytes": 5825
+    },
+    "src/green_reciprocity/configs/demo.json": {
+      "sha256": "ce0ce797803395a22201671cec41a8b832077e479d0ca99c3d5fb8b85d1e0a90",
+      "bytes": 186
+    },
+    "src/green_reciprocity/configs/paper.json": {
+      "sha256": "b3975a2ff0bfaeed27d17b79858f1241e58502ac5425bc97e63cb5dcd505f533",
+      "bytes": 251
+    },
+    "src/green_reciprocity/hierarchical.py": {
+      "sha256": "68dc4ab6f7c3f354919c46392a8ebf51a9bdde967b43a02795f556c4ab43df44",
+      "bytes": 7799
+    },
+    "src/green_reciprocity/hierarchical_gpu.py": {
+      "sha256": "00ce3c56e1cc7a6606c9860890e61cbee1b899b0cfcc93a9529b165067c1368b",
+      "bytes": 10973
+    },
+    "src/green_reciprocity/io.py": {
+      "sha256": "6d1d4ac17ad296a71bd3046576e79a16ab27c998f83d4ef26566366695a8c277",
+      "bytes": 3410
+    },
+    "src/green_reciprocity/kernels.py": {
+      "sha256": "9f03dd432f175253f0b71546cd991f30f9653bb634c5dd25e9a9e80b6373bc5a",
+      "bytes": 4200
+    },
+    "src/green_reciprocity/reconstruct.py": {
+      "sha256": "55399829766be5d7d5c3d854a470f084bde6f76af090bf649d787b46355a5be6",
+      "bytes": 5550
+    },
+    "src/green_reciprocity/solver.py": {
+      "sha256": "1bb96ea5ff4b024f717b9e62720fa0235863bd7e4cabbd74606726d7e92baebf",
+      "bytes": 13501
+    },
+    "src/green_reciprocity/tree_geometry.py": {
+      "sha256": "a1e81610859e78b837ed682019e93bd72391e2a303c8d635062e12edf191f262",
+      "bytes": 7868
+    },
+    "tests/test_core.py": {
+      "sha256": "73587d09de96a714e6c6855e99c33365e785b95086f920b69c0cafa1a695c536",
+      "bytes": 4365
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-11",
+  "version": "0.1.0",
+  "cpu_unit_tests": {
+    "passed": 7,
+    "failed": 0
+  },
+  "cpu_source_regression": {
+    "n": 96,
+    "dtype": "float64",
+    "max_vector_difference": 0.0,
+    "normal_residual": 0.0002083104349010371
+  },
+  "gpu_source_regression": {
+    "check": "original_vs_packaged_hierarchical",
+    "torch_deterministic_algorithms": true,
+    "points": 512,
+    "far_node_pairs": 2,
+    "max_vector_difference": 0.0,
+    "relative_vector_difference": 0.0,
+    "original_normal_residual": 0.0003025494806934148,
+    "packaged_normal_residual": 0.0003025494806934148,
+    "iterations_equal": true
+  },
+  "gpu_default_reduction_comparison": {
+    "relative_vector_difference": 0.00017089240806472154,
+    "max_vector_difference": 0.00039647826638100625,
+    "bitwise_equality": false
+  },
+  "gpu_check": {
+    "n": 512,
+    "hierarchical_adjoint_relative_error": 6.915153175152712e-06,
+    "far_node_pairs": 2,
+    "sphere_pco_percent": 100.0,
+    "sphere_iterations": 40,
+    "sphere_normal_residual": 3.005161488545127e-07
+  },
+  "installed_cli": {
+    "checked_outside_source_tree": true,
+    "checks": [
+      {
+        "step": 0,
+        "exit_code": 0
+      },
+      {
+        "step": 1,
+        "exit_code": 0
+      },
+      {
+        "step": 2,
+        "exit_code": 0
+      },
+      {
+        "step": 3,
+        "exit_code": 0
+      },
+      {
+        "step": 4,
+        "exit_code": 0
+      },
+      {
+        "step": 5,
+        "exit_code": 0
+      },
+      {
+        "step": 6,
+        "exit_code": 0
+      },
+      {
+        "step": 7,
+        "exit_code": 0
+      },
+      {
+        "step": 8,
+        "exit_code": 0
+      }
+    ],
+    "cpu_sphere_pco_percent": 100.0,
+    "cpu_sphere_mean_angle_degrees": 0.26060670435354044,
+    "cpu_sphere_normal_residual": 0.00011855941556859761,
+    "cpu_sphere_stop_reason": "iteration_limit"
+  },
+  "poisson_smoke": {
+    "input_sha256": "cd557924c98d012199d9b3e846eeeefd65a2a954452bcc9583c1e165b0dc55ae",
+    "poisson_sha256": "737c2cf07e30c6f22edd9b7935ca16f30323cc1ba906a9a605a6b0d83438c9b3",
+    "depth": 6,
+    "point_weight": 2.0,
+    "threads": 2,
+    "n_points": 512,
+    "normal_sign_adjustment": false,
+    "mesh_cleanup": false,
+    "status": "complete",
+    "mesh_sha256": "f83a077d74165e22bc23b779fd846c91548b062d5003af037582d335c0bcc18b",
+    "vertices": 4028,
+    "faces": 8052,
+    "validation": "Nonempty PLY header; surface quality is not evaluated here",
+    "wall_s": 0.37435000900040905
+  },
+  "archived_aggregation": {
+    "groups": 24,
+    "quality_means": 72,
+    "observations": 1122,
+    "models": 187,
+    "matched": true
+  },
+  "full_dataset_rerun": false
+}

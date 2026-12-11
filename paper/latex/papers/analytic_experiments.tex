@@ -1,0 +1,82 @@
+\subsection{Analytic surfaces}\label{sec:analytic-experiments}
+
+We use nine analytic configurations to examine orientation and reconstruction
+under controlled changes in sampling density, genus, connected components,
+cavities, and layer separation. They comprise a unit sphere, a nonuniformly
+sampled unit sphere, a torus, two separated spheres, a spherical domain with a
+toroidal cavity, two configurations of three concentric spherical boundaries,
+an ellipsoid, and three concentric ellipsoidal boundaries. The torus has major
+radius $1$ and minor radius $0.35$. The cavity uses the same torus inside a
+sphere of radius $2$. The separated spheres have radii $1$ and $0.7$ and
+centers $(\mp1.5,0,0)$. The nested spheres have radii $(1.5,1,0.5)$, and
+the close sphere layers have radii $(1.5,1.25,1)$. The ellipsoid has semiaxes
+$(1,0.72,0.48)$. Three homothetic copies with scale factors $1.5$, $1.25$,
+and $1$ give the close ellipsoid layers. The reference orientation points
+out of the material: it is inward
+on the toroidal cavity and has signs $(+,-,+)$ from the outermost to the
+innermost nested boundary.
+
+Each configuration supplies one clean cloud of 50,000 points, generated with
+seed 1606. Sampling is uniform in surface area, with component counts
+proportional to area, except for the nonuniform sphere, whose density is
+$(1+0.8z)/(4\pi)$. All nine configurations use the frozen GR and G3R
+settings in \cref{app:experimental-protocol}, with one run per method and cloud and no
+per-shape tuning. These geometry families were known during earlier
+development. Every configuration is retained in this new fixed-setting
+comparison. The runs use a local Quadro T2000 GPU. Timing on this machine is
+recorded for execution tracking and is not pooled with the historical timings.
+
+Point orientation is scored against exact analytic normals after predictions
+have been saved, without sign alignment. Besides PCO, we report the mean
+angular error $N^{-1}\sum_i\arccos(\widehat n_i\cdot n_i)$ in degrees,
+where both normals are normalized and the dot product retains its sign.
+These point averages follow the input sampling distribution, including the
+specified density on the nonuniform sphere. Each predicted field is passed
+to the same local screened Poisson executable with depth 10 and point
+weight 2 (degree-one elements, Neumann boundary conditions, single precision).
+The surface metrics use the same definitions, 200,000 area samples per
+direction, and minimal cleanup defined above. Their references are
+fixed parametric triangulations with 256 azimuthal intervals and 128 polar
+or tube intervals. Here $D$ is the reference mesh's bounding-box diagonal.
+Thus the point-normal reference is analytic, whereas the distance reference
+is a triangulated surface.
+
+\input{tables/analytic_surfaces.tex}
+
+\Cref{tab:analytic-surfaces} reports all 18 method--configuration pairs.
+GR attains 100\% PCO on eight configurations and 99.998\% on the nonuniform
+sphere, with one incorrectly oriented point among 50,000. G3R attains
+100\% PCO on all nine configurations. GR has the lower mean angular error
+on eight configurations. The nonuniform sphere gives $1.23^\circ$ for GR
+and $1.14^\circ$ for G3R. On the close ellipsoid layers, the respective
+mean angles are $1.74^\circ$ and $6.79^\circ$.
+
+GR also gives the lower surface distance on seven configurations. G3R has
+slightly lower distances on the separated spheres and the single ellipsoid.
+For the close sphere layers, $10^4\mathrm{CD}/D$ is $0.51$ for GR and
+$1.66$ for G3R. For the close ellipsoid layers, the values are $0.71$
+and $1.58$. These measurements distinguish correct orientation signs
+from angular accuracy and the distance of the reconstructed surface.
+
+GR has the lower sampled Hausdorff distance on all nine configurations.
+For the close sphere layers, $10^4\mathrm{HD}_K/D$ is $12.46$ for GR and
+$23.55$ for G3R. For the close ellipsoid layers, the values are $9.20$
+and $17.31$, respectively.
+
+\Cref{fig:analytic-reconstruction} displays the toroidal cavity,
+nested spheres, and close ellipsoid layers. The cutaways expose internal
+boundaries that exterior views would hide. Together with the complete table,
+they show the reconstructed cavity and layered geometry under the fixed
+point-cloud protocol.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.86\linewidth]{figures/analytic_reconstruction.pdf}
+  \caption{Analytic references and screened Poisson reconstructions from
+  50,000-point inputs. Columns show the reference, G3R, and GR.
+  Display-only cutaways retain $y\geq0$ without capping. Each row uses the
+  same orthographic camera, scale, material, and lighting. Two-sided shading
+  shows geometry rather than normal signs. All surface metrics use the complete
+  minimally cleaned meshes. Labels give $10^3\mathrm{CD}/D$.}
+  \label{fig:analytic-reconstruction}
+\end{figure}

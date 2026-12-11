@@ -1,0 +1,82 @@
+\Needspace{5\baselineskip}
+\section{A point-cloud orientation algorithm}
+\label{sec:approximation}
+
+\subsection{A finite objective based on the continuous model}
+Let $x_1,\ldots,x_N$ be the normalized sample positions, and let
+$q_j\in\R^3$ be vector coefficients. The implementation replaces the
+fundamental solution by
+\[
+ G_\varepsilon(x,y)=\frac{1}{4\pi\sqrt{|x-y|^2+\varepsilon^2}},\qquad
+ k_\varepsilon(x,y)=\nabla_yG_\varepsilon(x,y)
+ =\frac{x-y}{4\pi(|x-y|^2+\varepsilon^2)^{3/2}}.
+\]
+For selected anchor positions $z_\ell$ on the sampled cloud, set
+$p_{j\ell}=G_\varepsilon(z_\ell,x_j)$ and
+$d_{j\ell}=k_\varepsilon(z_\ell,x_j)$. The finite Gauss and reciprocity
+blocks are
+\begin{align}
+ (B_\varepsilon q)_i
+ &=\frac1N\sum_{j=1}^N k_\varepsilon(x_i,x_j)\cdot q_j,\label{eq:finite_B}\\
+ (C_{\varepsilon,\ell}q)_i
+ &=\frac1N\sum_{j=1}^N
+ \bigl[G_\varepsilon(x_i,x_j)d_{j\ell}
+       -p_{j\ell}k_\varepsilon(x_i,x_j)\bigr]\cdot q_j.
+ \label{eq:finite_C}
+\end{align}
+These blocks sample and regularize the kernel expressions motivating
+the continuous model. The anchor columns do not construct the exact
+densities $V^{-1}\chi_k$ or $V^{-1}x_j$, and the first test argument is
+also sampled finitely. They therefore do not implement the
+function-valued families of \cref{thm:id} exactly.
+
+With a weighted neighborhood-graph difference operator $L_W$, the finite method fits
+\begin{equation}\label{eq:finite_objective}
+ \min_{q\in\R^{3N}}
+ \|B_\varepsilon q+\tfrac12\mathbf1\|_2^2
+ +\lambda_r\sum_\ell\|C_{\varepsilon,\ell}q\|_2^2
+ +\lambda_g\|L_Wq\|_2^2+\lambda_0\|q\|_2^2.
+\end{equation}
+The nonnegative block weights use trace-based scaling in the implementation.
+Graph and ridge terms provide numerical regularization of this finite fit.
+The method uses diagonal variable scaling and LSQR~\cite{PaigeSaunders1982}
+to solve \eqref{eq:finite_objective} approximately. Predicted nonzero
+vectors are normalized before surface reconstruction.
+
+The factor $1/N$ makes $q$ a coefficient relative to the empirical
+sampling measure. For a strictly positive sampling density $p$ with respect to area, the
+corresponding geometric field is formally $m=pq$, with target
+$q=\nu/p$. Normalization removes this positive scale. The finite
+constraints remain an approximation to the continuous model.
+
+\subsection{Efficient operator application and solution}
+The Gauss and reciprocity blocks can be applied through shared scalar
+and vector kernel evaluations. Define the scalar action
+\[
+ (S_\varepsilon f)_i=\frac1N\sum_{j=1}^N
+ G_\varepsilon(x_i,x_j)f_j.
+\]
+Writing $p_\ell=(p_{j\ell})_j$ and $d_\ell=(d_{j\ell})_j$, the
+reciprocity action in \eqref{eq:finite_C} takes the form
+\[
+ C_{\varepsilon,\ell}q
+ =S_\varepsilon(d_\ell\cdot q)-B_\varepsilon(p_\ell q),
+\]
+where both products inside the operators are pointwise.
+The implementation evaluates these actions through a hierarchy of
+near and far interactions. Nearby blocks are evaluated directly,
+while distant interactions use aggregated source moments and stored
+far-field coefficients. Corresponding transpose actions supply the
+adjoint required by LSQR. This organization reuses the kernel routines
+across anchors and avoids assembling the full stacked least-squares
+matrix. The hierarchical actions approximate the dense kernel blocks.
+
+The computational sequence is to normalize positions, choose anchors
+and a neighborhood graph, set the kernel and block weights, and apply
+diagonally scaled LSQR using these forward and adjoint actions. The
+recovered nonzero vectors are normalized and passed to surface
+reconstruction. The weight normalization and stopping rule are specified
+in \cref{app:implementation}. \Cref{sec:empirical} records the fixed
+configuration used for the experiments. The continuous results concern
+the exact boundary model and do not supply a convergence guarantee
+for this finite algorithm.

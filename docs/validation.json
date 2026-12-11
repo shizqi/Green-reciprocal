@@ -1,0 +1,43 @@
+{
+  "status": "pass",
+  "version": "0.1.1",
+  "date": "2026-12-11",
+  "cpu_unit_tests": {
+    "passed": 7,
+    "failed": 0
+  },
+  "archived_aggregation": {
+    "observations": 748,
+    "groups": 16,
+    "quality_means": 48,
+    "matched": true
+  },
+  "paper_table_check": {
+    "analytic_results": 18,
+    "analytic_values": 72,
+    "main_values": 24,
+    "matched": true
+  },
+  "solver_kernels_presets_adapter_unchanged": true,
+  "prior_solver_release_validation": "validation_0_1_0.json",
+  "full_dataset_rerun": false,
+  "GPU_rerun": false,
+  "isolated_release_checks": {
+    "wheel_build_and_install": true,
+    "installed_import_and_both_CLIs": true,
+    "sdist_paper_and_data_included": true,
+    "table_writer_preserves_current_files": true,
+    "paper_isolated_compile": true,
+    "paper_text_matches_current_PDF": true,
+    "pdf_pages": 24,
+    "pdf_semicolons": 0,
+    "new_experiment_runs": 0
+  },
+  "environment": {
+    "python": "3.10.12",
+    "numpy": "1.26.4",
+    "scipy": "1.15.2",
+    "torch": "2.7.0+cu126",
+    "location": "local Linux workstation"
+  }
+}

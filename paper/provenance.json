@@ -1,0 +1,31 @@
+{
+  "manuscript_revision": "Remove visible semicolons from manuscript prose, captions and appendices through sentence breaks, conjunctions and commas. Use equivalent comma notation for two smooth vector-field spaces. Preserve mathematical content, qualifications, citations, all numbers, and the verified Table 1 CD/HD scale and two-decimal formatting.",
+  "manuscript_manifest_sha256": "4a096775635535e7600f5622b563b96b838f955a7ae9ffa19753d6e8fb3b2032",
+  "source_integration_record": "sessions/2026-12-11-no-semicolons/state.json",
+  "pdf_pages": 24,
+  "files": {
+    "GR_SIIMS.pdf": "8002c7cdeeead2bac3e97cef4a8657b5cf80f0bd495628a7624824514745efb7",
+    "latex/figures/analytic_reconstruction.pdf": "6ca64943a1edb3ee6eab108eb9760add7e12c3c3d167cb948c6a428804504faa",
+    "latex/figures/qualitative_abc.pdf": "48beda8113e0f4b8ea4c7ca46e4d7c07d10f1d4d020f4538920ef1db747f620f",
+    "latex/figures/qualitative_famous.pdf": "ae41939f9695d0e45526100ca7ed5107e4273812e2ce9b635f51c07d7624ecce",
+    "latex/main.tex": "d8d4af8ce5876d706cfa02657bac89196e34c4edae357b68f580cad45fca2846",
+    "latex/papers/analytic_experiments.tex": "f8011cdc8796732ce64ca8b6c336502d22cb94c7c21d3210a754b6bf2b8d9f18",
+    "latex/papers/approximation.tex": "634d88623266c77a0d0ce26d01e3a0054130336f402f87c70a5e52317247668a",
+    "latex/papers/discussion.tex": "e80bab489dae04a7af339f3fc9dfb8d4873d4b824b78b51138fd19d2826febaa",
+    "latex/papers/experimental_protocol.tex": "cdefab04242a00ebc0e955dd21396cbf3074f7aa3370431738b2d90b85df7c3d",
+    "latex/papers/experiments.tex": "83cef2a35f764d1249c469ec4d4db18758dad710ab4f34043de9baeba9b80b73",
+    "latex/papers/implementation_details.tex": "8b86fd6b5487ce32aa431bf1983828036290778aee5850908fe2d71fb95391af",
+    "latex/papers/introduction.tex": "8c16374745cbb6916470ec299c1cd92e29ae162bb7ad02b9e4a0268828d96879",
+    "latex/papers/model_motivation.tex": "1f259205e33040f48ad8257638f67f59a2074fcf63679e3e46d1bba27b98e5fa",
+    "latex/papers/qualitative.tex": "daa0b2d67ad858414caf72cb83daac40db7560c77dd79dc071e19302cc74f233",
+    "latex/papers/theory.tex": "0591353cf148307b57442644b1a0869ac1540da1ecedc747cb06e38dd6b5c96f",
+    "latex/references.bib": "7d5d40e64806ee113c482a84d64656b3219258a6cd87c34ea4e466c855d56699",
+    "latex/siamonline250211.cls": "1592e0ba520271156c7260b5f1424ad76d3cf591f2bf743d86eddcb4391a7e0c",
+    "latex/siamplain.bst": "a5df7c482dc7d4459f08b91c28437c3779284dcd82591acf1c977de7508ac6c7",
+    "latex/tables/analytic_surfaces.tex": "b89a73bcb687bd8525d8988e23010b761514faa97970a0c807ea9e7ea739e5de",
+    "latex/tables/empirical_clean.tex": "43c1a97d81a0c72ec067563d5bf77afa99955380ed0a10a739ecd1d60fc5db3e",
+    "latex/template-support/README.md": "0c1808f1e4c28b0dd08d219c3977962406871efe85fe4a6e3f8546d06f9261a6",
+    "latex/template-support/siamonline_220329_mirror.zip": "362e48e0bfcd8b06896a6d4781d0aa763ba6a970d283a7d03334b8ec326ffa5a",
+    "latex/template-support/siamonline_250211_mirror.zip": "f9b21d905ab52cf92ea87176e71d6509a575434e5a7d48e3f6e8ad906f97d69f"
+  }
+}

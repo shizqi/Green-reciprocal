@@ -1,0 +1,16 @@
+{
+  "backend": "hierarchical",
+  "device": "cuda",
+  "m": 64,
+  "probe_kind": "anchors",
+  "c": 0.03,
+  "alpha": 1.0,
+  "beta": 5.0,
+  "k": 4,
+  "ridge": 1e-8,
+  "maxiter": 60,
+  "tol": 2e-6,
+  "leaf_size": 32,
+  "theta": 0.4,
+  "precision": "ieee"
+}

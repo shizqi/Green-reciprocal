@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "green-reciprocity-gr"
+version = "0.1.1"
+description = "Position-only point-cloud normal orientation using Green reciprocity"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Zuoqiang Shi"}]
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["numpy>=1.24,<3", "scipy>=1.10,<2", "torch>=2.5,<3"]
+
+[project.urls]
+Repository = "https://github.com/shizqi/Green-reciprocal"
+Issues = "https://github.com/shizqi/Green-reciprocal/issues"
+
+[project.optional-dependencies]
+gpu = ["numba>=0.59,<1", "triton>=3.1,<4; sys_platform == 'linux'"]
+ply = ["plyfile>=1.0,<2"]
+
+[project.scripts]
+gr-orient = "green_reciprocity.cli:main"
+gr-reconstruct = "green_reciprocity.reconstruct:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+green_reciprocity = ["configs/*.json"]

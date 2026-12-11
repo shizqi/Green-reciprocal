@@ -1,0 +1,141 @@
+\section{From Gauss reconstruction to a reciprocity model}
+\label{sec:model_motivation}
+
+\subsection{The Gauss formula and the missing orientation constraints}
+Let $\Sigma=\partial\Omega$ be the boundary of a bounded smooth domain
+with outward unit normal $\nu$. The precise geometric assumptions, which
+allow disconnected components and nested cavities, are given in
+\cref{sec:model}. With
+$G(x,y)=(4\pi|x-y|)^{-1}$ and $-\Delta_yG(x,y)=\delta_x(y)$, the
+Gauss formula expresses the indicator of $\Omega$ as
+\begin{equation}\label{eq:gauss_indicator}
+ -\int_\Sigma\nabla_yG(x,y)\cdot\nu(y)\,dS_y
+ =\mathbf1_\Omega(x),\qquad x\notin\Sigma.
+\end{equation}
+Its average trace on the smooth boundary is $1/2$. Consequently, if
+the normal field is replaced by an unknown vector field $m$, the
+boundary equation is
+\begin{equation}\label{eq:gauss_alone}
+ \mathcal Gm(x):=\pv\int_\Sigma\nabla_yG(x,y)\cdot m(y)\,dS_y
+ =-\tfrac12,\qquad x\in\Sigma.
+\end{equation}
+This identity motivates recovery of normals from unoriented geometry,
+followed by evaluation of an implicit field for surface reconstruction.
+
+Parametric Gauss reconstruction (PGR) \cite{Lin2022} follows this
+approach by treating area-weighted normals as free vector parameters.
+For $N$ samples, its boundary constraints give $N$ scalar equations
+for $3N$ scalar unknowns. In the sign convention of
+\eqref{eq:gauss_alone}, the system has the form
+\[
+ A_G\mu=-\tfrac12\mathbf1,\qquad
+ A_G\in\R^{N\times3N},\quad \mu\in\R^{3N}.
+\]
+Thus $\dim\ker A_G\geq2N$. Whenever the equations are consistent,
+they cannot determine a unique vector solution. PGR computes a regularized vector estimate
+through an additional algebraic prescription, using a
+dual solve of the form
+\begin{equation}\label{eq:pgr_regularization}
+ \bigl[A_GA_G^T+(\alpha-1)\operatorname{diag}(A_GA_G^T)\bigr]\xi
+ =-\tfrac12\mathbf1,\qquad \mu=A_G^T\xi.
+\end{equation}
+Here $\alpha$ controls the imposed diagonal regularization. The sign
+has been converted from PGR's positive winding-number convention.
+The regularized estimate need not satisfy the original equations exactly.
+Such regularization supplies a numerical selection rule beyond the
+Gauss identity itself. It does not remove the nonuniqueness of the
+underlying Gauss-only model.
+
+The ambiguity also occurs before discretization. If $\tau$ is a
+smooth tangential field, surface integration by parts gives
+\[
+ \mathcal G\tau(x)
+ =-\int_\Sigma G(x,y)\operatorname{div}_\Sigma\tau(y)\,dS_y.
+\]
+Every divergence-free tangential field is therefore invisible to the
+Gauss constraint, so $\nu+\tau$ satisfies the same equation as $\nu$.
+This nullspace is discussed in G3R \cite{Wu2026} and in more general
+inverse-potential theory \cite{Baratchart2021Decomposition}.
+The modeling issue is consequently to identify additional geometric
+identities that distinguish the true normal within this ambiguity.
+
+\subsection{Augmenting Gauss constraints}
+Several subsequent methods pursue this direction by enriching the
+equations rather than relying on the Gauss boundary value alone.
+Convection augmented Gauss reconstruction (CAGR) \cite{Ma2025CAGR}
+adds a convection term to the underlying differential operator.
+Varying the velocity field supplies additional equations that use
+directional information. Anisotropic Gauss reconstruction (AGR)
+\cite{Ma2025AGR} obtains further constraints by varying anisotropic
+Laplace coefficients. Green's third identity reconstruction (G3R)
+\cite{Wu2026} instead couples the unknown field to harmonic test
+functions through Green's third identity. Its constant and coordinate
+tests eliminate purely tangential, divergence-free perturbations.
+These methods share the aim of recovering orientation through a
+richer set of constraints. Increasing their number alone, however,
+does not establish existence, uniqueness, and stability of the
+resulting continuous inverse problem. In particular, G3R leaves a
+rigorous characterization of its normal-direction nullspace open
+\cite[p.~9]{Wu2026}.
+
+Our construction follows this constraint-based approach using Green
+reciprocity for pairs of scalar harmonic potentials. The task is to
+derive identities satisfied by the outward normal and prove that
+their joint information with the Gauss formula determines that field
+stably, without prescribing its direction or magnitude in advance.
+
+\subsection{The Green-reciprocity orientation model}
+For smooth scalar densities $\rho$ and $\eta$ on $\Sigma$, define
+the single-layer potential and its continuous boundary trace by
+\[
+ S\rho(z)=\int_\Sigma G(z,y)\rho(y)\,dS_y,\qquad
+ V\rho=S\rho|_\Sigma.
+\]
+Write $\nabla^{\pv}S\rho$ for the average of its two boundary
+gradient traces. The potentials $S\rho$ and $S\eta$ are harmonic
+in $\Omega$, so Green's second identity gives
+\[
+ \int_\Sigma\bigl[(V\rho)\partial_\nu^iS\eta
+                    -(V\eta)\partial_\nu^iS\rho\bigr]dS=0,
+\]
+where $i$ denotes the trace from $\Omega$.
+The normal jump relation is
+$\partial_\nu^iS\rho=\nu\cdot\nabla^{\pv}S\rho+\rho/2$.
+On replacing the interior traces by their averages, the jump terms
+cancel because $V$ is symmetric:
+$\langle V\rho,\eta\rangle=\langle V\eta,\rho\rangle$.
+This yields a reciprocity constraint linear in the normal field.
+
+For an arbitrary $m\in C^\infty(\Sigma,\R^3)$, set
+\begin{equation}\label{eq:reciprocity_form}
+ B_m(\rho,\eta)=\int_\Sigma\bigl[
+ (V\rho)m\cdot\nabla^{\pv}S\eta
+ -(V\eta)m\cdot\nabla^{\pv}S\rho\bigr]dS.
+\end{equation}
+The proposed Green-reciprocity (GR) orientation model is
+\begin{equation}\label{eq:gr}
+ \mathcal Gm=-\tfrac12,\qquad B_m(\rho,\eta)=0
+ \quad\text{for all }\rho,\eta\in C^\infty(\Sigma).
+\end{equation}
+The weak expression \eqref{eq:reciprocity_form} is the definition.
+It avoids a pointwise product of singular boundary kernels.
+All constraints use surface positions, unoriented area measure, and
+the scalar kernel. The normal $\nu$ appears in their derivation and
+analysis, but is not an input to the equations. Neither $|m|=1$ nor
+membership in the normal bundle is imposed.
+
+The Gauss formula and Green's second identity establish existence:
+$m=\nu$ satisfies \eqref{eq:gr}. We prove that it is the unique
+smooth solution in \cref{thm:id}, including on boundaries with
+arbitrary finite nesting. The proof recovers the normal and tangential
+parts of $m-\nu$ through explicit function-valued probe families.
+It also gives a constructive test for exact compatibility of perturbed
+full data (\cref{thm:compat}) and a fixed-geometry Sobolev stability
+estimate (\cref{thm:coerc}). For observations in the specified data Hilbert spaces, including data
+outside the range of the exact model, the associated least-squares
+problems have unique solutions
+that depend Lipschitz continuously on the observations
+(\cref{cor:finiteLS,thm:fullLS}). These results establish the precise
+existence, uniqueness, and stability properties of the continuous
+orientation problem. The point-cloud algorithm in
+\cref{sec:approximation} approximates this model using finite probes, softened kernels, and numerical regularization.

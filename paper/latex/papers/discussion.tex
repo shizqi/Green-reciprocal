@@ -1,0 +1,47 @@
+\section{Discussion}\label{sec:discussion}
+
+The continuous result identifies a structural division of labor. Gauss
+couples the normal coefficient to tangential divergence. Reciprocity with
+threshold traces removes the remaining normal ambiguity through the
+region tree. Coordinate traces then remove the tangential field. The
+proof accommodates disconnected material, multiple cavities, positive
+genus, and arbitrary finite nesting under the stated one-sided smooth-domain
+hypothesis. It does not include cracks, open boundaries, self-intersections,
+or nonmanifold junctions.
+
+The stability statement is also specific. Its constants depend on the
+geometry, the Sobolev order, and the reciprocal threshold responses, and
+the original Gauss datum is measured one Sobolev derivative higher than
+the recovered coefficient. The full-data metric uses deliberately chosen
+probe weights. These facts prevent an interpretation as a uniform
+robustness theorem for arbitrary noisy or nonuniform point clouds.
+The topology-aware families provide an analytical recovery mechanism
+on the exact support. Extracting the necessary nesting information from
+unoriented samples is a separate problem.
+
+The point-cloud algorithm uses softened kernels, empirical quadrature,
+finite reciprocity probes, numerical regularization, and an iterative
+solve. Its convergence is outside the present continuous analysis.
+The observed deterioration with noise does not contradict
+continuous uniqueness, and the measurements do not isolate a single
+cause of that deterioration. Connecting sampled constraints to the
+continuous model remains a direction for future work.
+
+\section{Conclusion}
+
+Green reciprocity and the Gauss formula define a linear continuous model
+whose unique smooth solution is the outward unit normal on a bounded,
+locally one-sided smooth domain with finitely many boundary components.
+A finite collection of function-valued probe families gives an explicit
+recovery sequence. This reconstruction yields a criterion for exact
+full-data compatibility and geometry-dependent least-squares stability
+in the specified Sobolev spaces.
+
+A point-cloud algorithm approximates this continuous model using
+hierarchical kernel evaluation and scaled LSQR. In retrospective
+comparisons with G3R on 187 models using fixed benchmark configurations,
+GR achieves higher aggregate PCO and lower aggregate normalized
+surface distance on clean inputs. On the paired inputs with Gaussian noise
+of standard deviation $0.005D$, G3R retains higher aggregate PCO, while GR
+has lower mean surface distance, where $D$ is the
+reference mesh's bounding-box diagonal.

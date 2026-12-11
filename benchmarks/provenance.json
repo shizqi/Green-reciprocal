@@ -1,0 +1,48 @@
+{
+  "cohort": "reference_eligible_excluding_development",
+  "models": 187,
+  "method_cloud_observations": 748,
+  "methods": [
+    "G3R",
+    "GR"
+  ],
+  "conditions": [
+    "clean",
+    "noisy"
+  ],
+  "analytic_configurations": 9,
+  "analytic_method_configuration_pairs": 18,
+  "filter": "Current manuscript method subset, selected identity/status and PCO/CD/HD columns. Analytic CD and HD records joined by shape/method and saved result hash.",
+  "HD_K_source_field": "v2_sample_max_distance_over_D",
+  "HD_K_definition": "Maximum of two directional sample maxima, 200000 area samples per direction, shared with CD.",
+  "exact_continuous_hausdorff_computed": false,
+  "source_files": [
+    {
+      "path": "manuscript/siims_gr/tables/empirical_comparison_rows.csv",
+      "sha256": "809b05ec1f0a13d520e450c92a34d64fb91dd3fa6b5ce427209e50e5caa4127a"
+    },
+    {
+      "path": "manuscript/siims_gr/tables/empirical_comparison_summary.csv",
+      "sha256": "6153fc172e6dc73f25f8c351b472fb76bda4d4dad63a43ae88073ad4163bdd7c"
+    },
+    {
+      "path": "manuscript/siims_gr/tables/hausdorff_comparison_summary.csv",
+      "sha256": "08f9f23c180d15ca46726c708ac0e5b47164e3751e77a13116adb967b6f5e075"
+    },
+    {
+      "path": "manuscript/siims_gr/tables/analytic_comparison_rows.csv",
+      "sha256": "e2039489eabbde3edd140ba65ac1a2ab7e95978f067908f5b347b50eda3385f4"
+    },
+    {
+      "path": "manuscript/siims_gr/tables/hausdorff_analytic_rows.csv",
+      "sha256": "cd112d10688ffcf58ca84eae24870e9d27aebab220c252becab77fe1a23b7c52"
+    }
+  ],
+  "input_manifest": "Unchanged 374-cloud identity manifest from release 0.1.0.",
+  "artifacts": {
+    "main_per_model.csv": "973cfc51b8fc453d2d69450accb6f87cd470ee0ba9ad92aadd58809574c40b98",
+    "archived_summary.csv": "8eea3ccde8d867222a0dcf042dfbf7e6363784b49828ad5986e001839397a0b9",
+    "input_manifest.csv": "58bff0476deb1235ab7ff8043ac030cd8f5399eef20eac3f6be96ec394a2fff7",
+    "analytic_per_configuration.csv": "3348c7f00a3d5aaa2df2de58b871940da78b3081365978f32c5475d6ae8f6600"
+  }
+}

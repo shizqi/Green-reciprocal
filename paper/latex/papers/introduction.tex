@@ -1,0 +1,161 @@
+\section{Introduction}\label{sec:intro}
+
+A consistent normal field connects sampled geometry to the inside--outside
+structure of a solid. Poisson surface reconstruction and its screened
+variant use oriented samples to recover an implicit surface
+\cite{Kazhdan2006Poisson,ScreenedPoisson2013}. An incorrect orientation
+therefore changes the information supplied to the reconstruction.
+Local tangent estimation determines a normal line, whereas choosing the
+outward direction requires global information. Cavities expose this
+distinction: orienting every connected surface away from its own bounded
+interior gives the wrong material orientation on cavity walls.
+This raises an analytical question underlying normal-orientation algorithms:
+which global constraints determine the outward unit normal, and what
+information do they retain when the observations are perturbed?
+
+We address this question on a prescribed smooth embedded boundary.
+The unknown is an arbitrary boundary vector field, with neither unit length
+nor membership in the normal bundle imposed in advance. We combine the
+Gauss formula with weak Green reciprocity (GR), obtaining constraints that
+are linear in this field and use surface positions, unoriented area measure,
+and the scalar Laplace fundamental solution. Our analysis determines the
+information supplied by these constraints on disconnected boundaries with
+cavities and finite nesting.
+
+Local normal estimation has a substantial mathematical literature.
+Cuel et al.~\cite{Cuel2015RobustGeometry} analyze the robustness of normal
+estimation using a generalized Voronoi covariance measure. Law and
+Kang~\cite{Law2026CreaseNormals} construct crease-aware normals through
+principal component analysis (PCA) and neighborhood selection.
+The global sign choice is addressed by orientation algorithms.
+Hoppe et al.~\cite{Hoppe1992} propagate tangent-plane signs
+along a graph. Jakob et al.~\cite{Jakob2019Parallel} encode orientation
+compatibility in a graph energy and use parallel greedy edge collapse
+to merge consistently oriented regions. Dipole propagation
+\cite{Metzer2021Dipole} combines learned local patch orientations with a
+global electric-field construction. These approaches make different choices
+about how to obtain and propagate orientation evidence. More recent methods
+also include linear and stochastic formulations
+\cite{Gotsman2024Linear,Huang2024Stochastic}.
+Fu et al.~\cite{Fu2025Delaunay} recover a relaxed sign field through a sparse
+least-squares problem on a Delaunay graph. An electrostatic formulation optimizes an adaptive
+particle field to be orthogonal to estimated tangent planes
+\cite{Wang2026Electrostatic}. Global orientation, linear formulations, and
+potential-field reasoning thus have substantial precedents.
+
+Variational models reconstruct the surface itself from geometric fitting
+energies. Zhao et al.~\cite{Zhao2000Variational} evolve a level-set surface
+using a distance-weighted surface energy. He et al.~\cite{He2021FastSurface}
+develop semi-implicit and augmented-Lagrangian algorithms for this model.
+He, Kang, and Liu~\cite{He2020Curvature} introduce mean-curvature
+regularization to reconstruct surfaces from point positions without
+precomputed normals or curvatures. Liu~\cite{Liu2026PCASurface} uses
+PCA-derived normal information as a variational regularizer for
+reconstruction from incomplete point clouds.
+
+Region-based representations provide another route to these reconstruction
+problems. Liang, Park, and Zhao~\cite{Liang2013ConvexSurface} formulate
+reconstruction as convexified binary image segmentation, using an edge
+indicator and an initial inside--outside image built from estimated oriented
+normals. Wang~\cite{Wang2021Threshold} represents the enclosed region by an
+indicator function and develops heat-kernel convolution and thresholding
+iterations for a distance-weighted surface energy. A recent preprint by
+Hu et al.~\cite{Hu2026ThresholdCurvature} combines this indicator-function
+approach with operator splitting for curvature-regularized reconstruction.
+
+Orientation can also be coupled to the reconstruction of an implicit
+function. Variational implicit point set surfaces define an implicit surface
+from unoriented points through constrained quadratic optimization
+\cite{Huang2019Variational}. Iterative Poisson surface reconstruction
+(iPSR) alternates reconstruction and normal updates, starting from randomly
+initialized normals \cite{Hou2022IPSR}. Learning-based methods provide
+additional representations: Points2Surf combines local and global shape
+information in an implicit reconstruction \cite{Erler2020Points2Surf},
+while Shape as Points makes Poisson reconstruction differentiable
+\cite{Peng2021SAP}. These methods motivate the practical goal of recovering
+surfaces from unoriented data. We study the boundary-field inverse problem
+through its nullspace, compatible data, and stability on a prescribed surface.
+
+Gauss and winding-number methods are particularly close to this viewpoint.
+Generalized and fast winding numbers connect oriented geometry to
+inside--outside information \cite{Jacobson2013,Barill2018FastWinding}.
+Parametric Gauss reconstruction (PGR) \cite{Lin2022} makes area-weighted
+normals the unknowns in an underdetermined Gauss system and uses
+regularization to obtain a vector estimate. Convection augmented Gauss
+reconstruction (CAGR), anisotropic Gauss reconstruction (AGR), and
+Green's third identity reconstruction (G3R) add constraints through
+modified differential operators or harmonic identities
+\cite{Ma2025CAGR,Ma2025AGR,Wu2026}.
+\Cref{sec:model_motivation} develops this modeling progression and
+introduces the reciprocity constraints studied here.
+Related approaches include globally consistent normal orientation
+(GCNO), which regularizes the winding-number field \cite{Xu2023GCNO},
+and winding-number normal consistency (WNNC), which couples Gauss-residual
+updates to alignment with the negative winding-field gradient and
+per-point rescaling \cite{Lin2024WNNC}.
+
+G3R provides the closest comparison based on harmonic identities. Its analysis explicitly
+allows arbitrary boundary vector fields, identifies the tangential Gauss
+nullspace, and eliminates it using constant and coordinate harmonic tests.
+We use this existing coordinate-test mechanism after recovering the normal
+coefficient. G3R leaves a rigorous characterization of its normal-direction
+nullspace as a future question \cite[p.~9]{Wu2026}.
+For GR, depth-threshold traces resolve the normal ambiguity and yield
+uniqueness of the full boundary vector field.
+
+Related inverse-potential theory characterizes nullspaces of general vector
+densities through coupled normal and tangential boundary operators,
+including the divergence-free tangential kernel
+\cite{Baratchart2021Decomposition}. Our tools are classical layer potentials,
+jump relations, symmetrization,
+and the maximum principle
+\cite{McLean2000,GilbargTrudinger2001,Ando2025}. The analytical difficulty
+specific to GR is to turn the coupled normal and tangential residuals into
+an invertible recovery sequence across the region tree. Threshold traces
+organize the recovery by nesting depth: their averaged normal responses
+have a strict sign on the layer being recovered, by the maximum principle
+and Hopf's lemma.
+Three coordinate traces then recover the tangential field.
+The contributions of this paper are as follows.
+\begin{enumerate}
+\item \emph{A mathematical model for normal orientation.}
+We combine the Gauss formula with weak Green reciprocity to formulate
+orientation as a continuous linear inverse problem on an unoriented
+boundary (\cref{sec:model_motivation}). The model determines both the
+direction and unit magnitude of an otherwise unconstrained boundary
+vector field.
+\item \emph{Existence, uniqueness, and stability of the orientation model.}
+For a bounded, locally one-sided smooth domain with finitely many
+boundary components, we prove that the outward unit normal is
+the unique smooth solution (\cref{thm:id}). An explicit recovery
+uses $L$ depth-threshold and three coordinate probe families, where
+$L$ is the maximum nesting depth. Each family fixes the second argument
+and retains all smooth first-argument tests, yielding a function-valued
+datum. The same construction
+characterizes exactly compatible perturbed full data
+(\cref{thm:compat}) and yields coercivity in a Sobolev graph space
+controlling the normal coefficient, tangential field, and surface
+divergence (\cref{thm:coerc}). The constants depend on the fixed
+geometry, and the Gauss residual is measured one Sobolev derivative
+higher than the recovered coefficient. Standard Hilbert-space
+arguments then give unique least-squares solutions with Lipschitz
+dependence on observations in the specified data Hilbert spaces,
+including incompatible observations.
+\item \emph{An efficient point-cloud orientation algorithm based on the model.}
+We develop a point-cloud approximation of the continuous model using
+sampled Gauss and reciprocity constraints, hierarchical kernel evaluation,
+and diagonally scaled LSQR (\cref{sec:approximation}). These computational choices support
+the orientation of point clouds for subsequent surface reconstruction.
+We evaluate the practical method against G3R on analytic surfaces and a
+retrospective multi-dataset collection (\cref{sec:empirical}).
+\end{enumerate}
+
+The experiments compare orientation and reconstruction quality on clean
+inputs and quantify the degradation under Gaussian noise.
+
+\Cref{sec:model_motivation} derives the model from the limitations of
+Gauss reconstruction. \Cref{sec:model,sec:identifiability} develop its
+analytical setting and establish identifiability.
+\Cref{sec:compatibility,sec:least_squares} develop compatibility
+and least squares. \Cref{sec:approximation} presents the point-cloud
+algorithm, and \cref{sec:empirical} reports the numerical evidence.

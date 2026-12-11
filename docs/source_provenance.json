@@ -1,0 +1,49 @@
+{
+  "release": "0.1.1",
+  "method": "original GR",
+  "sources": [
+    {
+      "source": "solver.py",
+      "sha256": "a5ccc1b819b13188907924ed3d84e41816e980990f3c2baa61a457b9e5ed5ef8",
+      "packaged": "src/green_reciprocity/solver.py"
+    },
+    {
+      "source": "kernels.py",
+      "sha256": "de1c2f721858c253e1a82e52bd5d060ea304b02311cef35d55f24397da1bf269",
+      "packaged": "src/green_reciprocity/kernels.py"
+    },
+    {
+      "source": "hierarchical.py",
+      "sha256": "7992b053b371d73d8a4c8e31767cee38a89f3efa2803860f329464ca6001a7bb",
+      "packaged": "src/green_reciprocity/hierarchical.py"
+    },
+    {
+      "source": "hierarchical_gpu.py",
+      "sha256": "00ce3c56e1cc7a6606c9860890e61cbee1b899b0cfcc93a9529b165067c1368b",
+      "packaged": "src/green_reciprocity/hierarchical_gpu.py"
+    },
+    {
+      "source": "tree_geometry.py",
+      "sha256": "a1e81610859e78b837ed682019e93bd72391e2a303c8d635062e12edf191f262",
+      "packaged": "src/green_reciprocity/tree_geometry.py"
+    }
+  ],
+  "adaptations": [
+    "Removed harmonic augmentation, PCG and single-level clustered dispatch.",
+    "Converted core imports to package-relative imports.",
+    "Set defaults to paper weights and 64 anchors; Python API defaults to cached CPU.",
+    "Set hierarchical precision default to ieee.",
+    "Added argument validation; original numerical LSQR and kernel operations retained.",
+    "CUDA synchronization and memory queries explicitly target the requested device."
+  ],
+  "release_update": {
+    "solver_and_kernel_changes": false,
+    "presets_and_adapter_changes": false,
+    "changes": [
+      "Current G3R/GR benchmark subset and HD_K fields",
+      "Analytic records and two-table verification/rebuilding",
+      "Current manuscript PDF and LaTeX",
+      "Release metadata, docs and CI"
+    ]
+  }
+}
