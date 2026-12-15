@@ -1,5 +1,14 @@
 # Changelog
 
+## Manuscript update — 2026-12-15
+
+- Add the 20-page arXiv-ready manuscript, single-file LaTeX source and upload ZIP.
+- Point the main paper links and citation metadata to the current manuscript.
+- Include source hashes and successful isolated compilation checks.
+- Preserve the earlier SIIMS snapshot and archived benchmark data.
+
+The solver code remains at version 0.1.1.
+
 ## 0.1.1 — 2026-12-11
 
 - Synchronize the current 24-page manuscript PDF and compilable LaTeX sources.

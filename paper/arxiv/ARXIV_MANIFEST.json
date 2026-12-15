@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "pdf_pages": 20,
+  "cited_references": 37,
+  "source_files": {
+    "figures/analytic_reconstruction.pdf": "6ca64943a1edb3ee6eab108eb9760add7e12c3c3d167cb948c6a428804504faa",
+    "figures/qualitative_abc.pdf": "48beda8113e0f4b8ea4c7ca46e4d7c07d10f1d4d020f4538920ef1db747f620f",
+    "figures/qualitative_famous.pdf": "ae41939f9695d0e45526100ca7ed5107e4273812e2ce9b635f51c07d7624ecce",
+    "main.bbl": "8b4c078f0e9bb8779d28a781ba8e473cb3f72fb75c1014e5636710ae14abfa8a",
+    "main.tex": "9298c4e2d049409fc5e9557cf21a35a0be4af413938c5fe7c2afa76ed5189239",
+    "references.bib": "7d5d40e64806ee113c482a84d64656b3219258a6cd87c34ea4e466c855d56699",
+    "siamonline250211.cls": "1592e0ba520271156c7260b5f1424ad76d3cf591f2bf743d86eddcb4391a7e0c",
+    "siamplain.bst": "a5df7c482dc7d4459f08b91c28437c3779284dcd82591acf1c977de7508ac6c7"
+  },
+  "source_master_sha256": "202306d37384229e7bc20067e465df04483ba69ddeb06a613965354985ac0a2c",
+  "format_only": true,
+  "shipped_bbl_compile": true,
+  "isolated_pdf_text_matches": true,
+  "arxiv_submission_performed": false,
+  "checked_utc": "2026-12-15T05:04:38.718699+00:00"
+}

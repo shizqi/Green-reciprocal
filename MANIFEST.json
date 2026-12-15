@@ -1,12 +1,12 @@
 {
   "project": "Green Reciprocity (original GR)",
   "version": "0.1.1",
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "created_utc": "2026-12-11T07:56:56.912711+00:00",
   "license": "MIT",
   "manifest_scope": "All payload files except MANIFEST.json and SHA256SUMS",
   "manuscript": {
-    "pdf_pages": 24,
+    "pdf_pages": 20,
     "main_records": 748,
     "analytic_results": 18,
     "methods": [
@@ -18,7 +18,12 @@
       "CD",
       "HD_K",
       "analytic mean angle"
-    ]
+    ],
+    "current_pdf": "paper/arxiv/GR_arXiv.pdf",
+    "current_source": "paper/arxiv/GR_arXiv/main.tex",
+    "arxiv_submission_performed": false,
+    "earlier_siims_snapshot_pages": 24,
+    "main_records_scope": "Archived benchmark observations, including historical conditions"
   },
   "payload_files": {
     ".github/workflows/tests.yml": {
@@ -30,24 +35,24 @@
       "bytes": 126
     },
     "CHANGELOG.md": {
-      "sha256": "c1d55ab4ed03f08969355d2279eae457d27df7011a021f949137210b6ed7f71b",
-      "bytes": 829
+      "sha256": "d326fe060a4fb97c6428f21bbafd03e764697e2fdfe389d90c4cd3250232b17a",
+      "bytes": 1206
     },
     "CITATION.cff": {
-      "sha256": "09e5d4e14e5e709459455eaee3bb01b1b7a21934aa7a90536b45c631cf18e870",
-      "bytes": 592
+      "sha256": "354ba2d77be95331302e004d0cbcfef75a3e7aa65af646751ffa4f169f60fb2d",
+      "bytes": 671
     },
     "LICENSE": {
       "sha256": "009f815c6efac462522cf67615d3655038f769bdec396b1203fffd0f8dd2b07f",
       "bytes": 1069
     },
     "MANIFEST.in": {
-      "sha256": "3be69524a6f863ee79d120f21d3a6f06a586482a6bb452263029e95ca11296cc",
-      "bytes": 316
+      "sha256": "1815608754fe21b28ae7dd3de01be3009605511069e41688ff5df11968dc9ee7",
+      "bytes": 339
     },
     "README.md": {
-      "sha256": "659833413056f99e2a4d3f7d8d0c20be7ff7555d0477b2bd6f556d3ad8e73086",
-      "bytes": 8653
+      "sha256": "d447b0423a1d84bd0342fcb3c6157f95e75c6f7e235a2badd965bda0bc02158c",
+      "bytes": 8968
     },
     "benchmarks/analytic_per_configuration.csv": {
       "sha256": "3348c7f00a3d5aaa2df2de58b871940da78b3081365978f32c5475d6ae8f6600",
@@ -114,8 +119,68 @@
       "bytes": 5928325
     },
     "paper/README.md": {
-      "sha256": "3b8066366cf86b57ba2ecf9c0cffec7de6e7acd9928693e367b9823806c7135b",
-      "bytes": 1794
+      "sha256": "034c4691fd8a40c859bd7c6e08472e72313bbfc8fa8af51ba8a6eb4e6a713a8d",
+      "bytes": 2295
+    },
+    "paper/arxiv/ARXIV_MANIFEST.json": {
+      "sha256": "3ce36b3375724f872fa89cae5d20877f21c2ed36fc7ec8c6b73d8032f45c76c5",
+      "bytes": 1132
+    },
+    "paper/arxiv/GR_arXiv.pdf": {
+      "sha256": "9dc6253f7ae613bd304f0cf4e94f12e8528e5f038a7fb9ae030fe52d6d6ce9a5",
+      "bytes": 5888046
+    },
+    "paper/arxiv/GR_arXiv/figures/analytic_reconstruction.pdf": {
+      "sha256": "6ca64943a1edb3ee6eab108eb9760add7e12c3c3d167cb948c6a428804504faa",
+      "bytes": 1362945
+    },
+    "paper/arxiv/GR_arXiv/figures/qualitative_abc.pdf": {
+      "sha256": "48beda8113e0f4b8ea4c7ca46e4d7c07d10f1d4d020f4538920ef1db747f620f",
+      "bytes": 2097523
+    },
+    "paper/arxiv/GR_arXiv/figures/qualitative_famous.pdf": {
+      "sha256": "ae41939f9695d0e45526100ca7ed5107e4273812e2ce9b635f51c07d7624ecce",
+      "bytes": 2009017
+    },
+    "paper/arxiv/GR_arXiv/main.bbl": {
+      "sha256": "8b4c078f0e9bb8779d28a781ba8e473cb3f72fb75c1014e5636710ae14abfa8a",
+      "bytes": 10473
+    },
+    "paper/arxiv/GR_arXiv/main.tex": {
+      "sha256": "9298c4e2d049409fc5e9557cf21a35a0be4af413938c5fe7c2afa76ed5189239",
+      "bytes": 57703
+    },
+    "paper/arxiv/GR_arXiv/references.bib": {
+      "sha256": "7d5d40e64806ee113c482a84d64656b3219258a6cd87c34ea4e466c855d56699",
+      "bytes": 13504
+    },
+    "paper/arxiv/GR_arXiv/siamonline250211.cls": {
+      "sha256": "1592e0ba520271156c7260b5f1424ad76d3cf591f2bf743d86eddcb4391a7e0c",
+      "bytes": 78041
+    },
+    "paper/arxiv/GR_arXiv/siamplain.bst": {
+      "sha256": "a5df7c482dc7d4459f08b91c28437c3779284dcd82591acf1c977de7508ac6c7",
+      "bytes": 20596
+    },
+    "paper/arxiv/GR_arXiv_source.zip": {
+      "sha256": "3922e7708dd631736b4e37096d42f5f9b3844934c0b20fb4d189fcc2f9396559",
+      "bytes": 5429442
+    },
+    "paper/arxiv/README.md": {
+      "sha256": "2680fc153dc20e2bef9731b26917db091a0ca37eb522ae9c85814a3315174b60",
+      "bytes": 1671
+    },
+    "paper/arxiv/README_CN.md": {
+      "sha256": "361fb153561834b3a9e55c4e718ee8bfb866edd77c9aace558f873265c000168",
+      "bytes": 708
+    },
+    "paper/arxiv/SHA256SUMS": {
+      "sha256": "04a3567e4001b7f9f9af11dce7bdde55058f73391bd2a046321706ce2d6dd850",
+      "bytes": 251
+    },
+    "paper/arxiv/submission_metadata.txt": {
+      "sha256": "2b08c3b9d82140b487e7cc56ae874974f856de59e93244ef696f487454899db2",
+      "bytes": 1442
     },
     "paper/latex/figures/analytic_reconstruction.pdf": {
       "sha256": "6ca64943a1edb3ee6eab108eb9760add7e12c3c3d167cb948c6a428804504faa",
@@ -281,5 +346,6 @@
       "sha256": "73587d09de96a714e6c6855e99c33365e785b95086f920b69c0cafa1a695c536",
       "bytes": 4365
     }
-  }
+  },
+  "updated_utc": "2026-12-15T05:29:50.170175+00:00"
 }

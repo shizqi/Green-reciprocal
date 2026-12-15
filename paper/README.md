@@ -1,6 +1,19 @@
-# Current manuscript
+# Manuscript
 
-[GR_SIIMS.pdf](GR_SIIMS.pdf) is the current 24-page English manuscript,
+The current version is **Green Reciprocity for Normal Orientation**, by
+Zuoqiang Shi, prepared for arXiv submission.
+
+- [Current PDF (20 pages)](arxiv/GR_arXiv.pdf)
+- [arXiv upload source ZIP](arxiv/GR_arXiv_source.zip)
+- [Single-file LaTeX source](arxiv/GR_arXiv/main.tex)
+- [Build instructions and validation](arxiv/README.md)
+
+## Earlier SIIMS snapshot
+
+The files below preserve the December 11, 2026 snapshot. Its metadata and
+table-checking scripts describe that archived version.
+
+[GR_SIIMS.pdf](GR_SIIMS.pdf) is the earlier 24-page English manuscript,
 **Green Reciprocity for Normal Orientation: Modeling, Identifiability, and
 Stability**, by Zuoqiang Shi. It contains 37 cited references, two tables and
 three figures. It is an unpublished manuscript.
@@ -9,9 +22,9 @@ The analytic-surface comparison comes first. Both tables compare G3R and GR
 using PCO, CD and the sampled Hausdorff estimate HD_K. Table 1 also reports
 mean angular error. In Table 1, CD and HD_K use a 10^4 scale with two decimal
 places, and exact 100% PCO is displayed as 100. Table 2 uses the labeled 10^3
-scales. The current manuscript prose has no visible semicolons.
+scales. The archived manuscript prose has no visible semicolons.
 
-## Build
+## Build the earlier snapshot
 
 Install a TeX distribution with pdfLaTeX, BibTeX and latexmk, then run:
 

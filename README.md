@@ -9,15 +9,18 @@ Point-cloud normal orientation from positions using the Gauss formula and Green
 reciprocity. The solver fits density-weighted vectors, normalizes their directions,
 and exports oriented points for surface reconstruction.
 
-Companion implementation for **Green Reciprocity for Normal Orientation:
-Modeling, Identifiability, and Stability**, Zuoqiang Shi, manuscript (2026).
+Companion implementation for **Green Reciprocity for Normal Orientation**,
+Zuoqiang Shi, manuscript (2026).
 
-[Current paper PDF](paper/GR_SIIMS.pdf) · [LaTeX source and build instructions](paper/README.md)
+[Current paper PDF (20 pages)](paper/arxiv/GR_arXiv.pdf) ·
+[arXiv source ZIP](paper/arxiv/GR_arXiv_source.zip) ·
+[LaTeX source and build instructions](paper/arxiv/README.md)
 
 This package contains the original GR method, a hierarchical CUDA backend,
 CPU reference backends, and the archived data needed to recompute the manuscript's
-main quality summaries and analytic-surface tables. Version 0.1.1 synchronizes
-the package with the current G3R/GR comparison and sampled Hausdorff metric.
+quality summaries and analytic-surface tables. The current 20-page manuscript
+is available in `paper/arxiv/`. The code remains at version 0.1.1, with the
+G3R/GR comparison and sampled Hausdorff metric.
 The discrete algorithm approximates the continuous model.
 The continuous uniqueness and stability results do not establish convergence of
 the sampled solver.
@@ -172,7 +175,9 @@ The summary script verifies data hashes and recomputes 16 dataset/condition/meth
 groups from 748 archived observations covering 187 models, clean and noisy inputs,
 and G3R/GR. It reports PCO, CD and sampled Hausdorff distance HD_K. The table
 builder also verifies all 18 analytic results and the values, scales and bolding
-in both manuscript tables. Use `--write` to regenerate their numerical cells.
+in the archived table sources under `paper/latex/tables/`. Use `--write` to
+regenerate those numerical cells. The current arXiv manuscript contains its
+tables directly in `paper/arxiv/GR_arXiv/main.tex`.
 Raw meshes and point arrays are external to this package.
 [docs/benchmark.md](docs/benchmark.md) gives the data sources, input identities,
 metric definitions and limits of this reproduction step.
@@ -184,7 +189,8 @@ src/green_reciprocity/   Solver, kernels, CLI, I/O and reconstruction adapter
 examples/               Deterministic point-cloud example
 scripts/                Orientation evaluation, aggregation and paper table checks
 benchmarks/             Main and analytic metrics, input identities and summaries
-paper/                  Current 24-page PDF and compilable LaTeX sources
+paper/arxiv/            Current 20-page PDF, single-file LaTeX and arXiv source ZIP
+paper/                  Earlier SIIMS snapshot and template distribution records
 tests/                  CPU operator and integration checks
 docs/                   Algorithm, benchmark protocol, provenance and validation
 .github/workflows/      CPU continuous-integration workflow
@@ -194,7 +200,7 @@ See [docs/algorithm.md](docs/algorithm.md) for the finite objective,
 [docs/source_provenance.json](docs/source_provenance.json) for source hashes and
 release adaptations, and [CITATION.cff](CITATION.cff) for citation metadata.
 The manuscript has no publication DOI recorded in this package.
-See [CHANGELOG.md](CHANGELOG.md) for the 0.1.1 update.
+See [CHANGELOG.md](CHANGELOG.md) for the manuscript and code updates.
 
 ## License
 

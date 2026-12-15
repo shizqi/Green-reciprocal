@@ -1,0 +1,218 @@
+\begin{thebibliography}{10}
+
+\bibitem{Ando2025}
+{\sc K.~Ando, H.~Kang, Y.~Miyanishi, and M.~Putinar}, {\em {Carleman}
+  factorization of layer potentials on smooth domains}, Archive for Rational
+  Mechanics and Analysis, 249 (2025), p.~35,
+  \url{https://doi.org/10.1007/s00205-025-02106-y}.
+
+\bibitem{Baratchart2021Decomposition}
+{\sc L.~Baratchart, C.~Gerhards, and A.~Kegeles}, {\em Decomposition of
+  {$L^2$}-vector fields on {Lipschitz} surfaces: Characterization via
+  null-spaces of the scalar potential}, SIAM Journal on Mathematical Analysis,
+  53 (2021), pp.~4096--4117, \url{https://doi.org/10.1137/20M1387754}.
+
+\bibitem{Barill2018FastWinding}
+{\sc G.~Barill, N.~G. Dickson, R.~Schmidt, D.~I.~W. Levin, and A.~Jacobson},
+  {\em Fast winding numbers for soups and clouds}, ACM Transactions on
+  Graphics, 37 (2018), pp.~43:1--43:12,
+  \url{https://doi.org/10.1145/3197517.3201337}.
+
+\bibitem{Cuel2015RobustGeometry}
+{\sc L.~Cuel, J.-O. Lachaud, Q.~M{\'e}rigot, and B.~Thibert}, {\em Robust
+  geometry estimation using the generalized {Voronoi} covariance measure}, SIAM
+  Journal on Imaging Sciences, 8 (2015), pp.~1293--1314,
+  \url{https://doi.org/10.1137/140977552}.
+
+\bibitem{Erler2020Points2Surf}
+{\sc P.~Erler, P.~Guerrero, S.~Ohrhallinger, N.~J. Mitra, and M.~Wimmer}, {\em
+  {Points2Surf} learning implicit surfaces from point clouds}, in Computer
+  Vision -- ECCV 2020, vol.~12350 of Lecture Notes in Computer Science,
+  Springer, 2020, pp.~108--124,
+  \url{https://doi.org/10.1007/978-3-030-58558-7_7},
+  \url{https://link.springer.com/chapter/10.1007/978-3-030-58558-7_7}.
+
+\bibitem{Fu2025Delaunay}
+{\sc R.~Fu, J.~Zheng, and L.~Yu}, {\em Consistent normal orientation for {3D}
+  point clouds via least squares on {Delaunay} graph}, in Proceedings of the
+  IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2025,
+  pp.~16932--16942,
+  \url{https://openaccess.thecvf.com/content/CVPR2025/html/Fu_Consistent_Normal_Orientation_for_3D_Point_Clouds_via_Least_Squares_CVPR_2025_paper.html}.
+
+\bibitem{GilbargTrudinger2001}
+{\sc D.~Gilbarg and N.~S. Trudinger}, {\em Elliptic Partial Differential
+  Equations of Second Order}, Springer, 2nd~ed., 2001,
+  \url{https://doi.org/10.1007/978-3-642-61798-0}.
+
+\bibitem{Gotsman2024Linear}
+{\sc C.~Gotsman and K.~Hormann}, {\em A linear method to consistently orient
+  normals of a {3D} point cloud}, in ACM SIGGRAPH 2024 Conference Papers, 2024,
+  pp.~1--10, \url{https://doi.org/10.1145/3641519.3657429}.
+
+\bibitem{He2021FastSurface}
+{\sc Y.~He, M.~Huska, S.~H. Kang, and H.~Liu}, {\em Fast algorithms for surface
+  reconstruction from point cloud}, in Mathematical Methods in Image Processing
+  and Inverse Problems, vol.~360 of Springer Proceedings in Mathematics \&
+  Statistics, Springer, Singapore, 2021, pp.~61--80,
+  \url{https://doi.org/10.1007/978-981-16-2701-9_4}.
+
+\bibitem{He2020Curvature}
+{\sc Y.~He, S.~H. Kang, and H.~Liu}, {\em Curvature regularized surface
+  reconstruction from point clouds}, SIAM Journal on Imaging Sciences, 13
+  (2020), pp.~1834--1859, \url{https://doi.org/10.1137/20M1314525}.
+
+\bibitem{Hoppe1992}
+{\sc H.~Hoppe, T.~DeRose, T.~Duchamp, J.~McDonald, and W.~Stuetzle}, {\em
+  Surface reconstruction from unorganized points}, in Proceedings of SIGGRAPH
+  1992, New York, NY, USA, 1992, Association for Computing Machinery,
+  pp.~71--78, \url{https://doi.org/10.1145/133994.134011}.
+
+\bibitem{Hou2022IPSR}
+{\sc F.~Hou, C.~Wang, W.~Wang, H.~Qin, C.~Qian, and Y.~He}, {\em Iterative
+  {Poisson} surface reconstruction ({iPSR}) for unoriented points}, ACM
+  Transactions on Graphics, 41 (2022), pp.~128:1--128:13,
+  \url{https://doi.org/10.1145/3528223.3530096}.
+
+\bibitem{Hu2026ThresholdCurvature}
+{\sc Y.~Hu, H.~Liu, D.~Wang, and T.~Zeng}, {\em A thresholding based
+  operator-splitting method for curvature-regularized surface reconstruction}.
+\newblock arXiv:2607.29584 [math.NA], 2026,
+  \url{https://doi.org/10.48550/arXiv.2607.29584}.
+\newblock Preprint, version 2.
+
+\bibitem{Huang2024Stochastic}
+{\sc G.~Huang, Q.~Fang, Z.~Zhang, L.~Liu, and X.-M. Fu}, {\em Stochastic normal
+  orientation for point clouds}, ACM Transactions on Graphics, 43 (2024),
+  pp.~1--12, \url{https://doi.org/10.1145/3687944}.
+
+\bibitem{Huang2019Variational}
+{\sc Z.~Huang, N.~Carr, and T.~Ju}, {\em Variational implicit point set
+  surfaces}, ACM Transactions on Graphics, 38 (2019), pp.~1--13,
+  \url{https://doi.org/10.1145/3306346.3322994}.
+
+\bibitem{Jacobson2013}
+{\sc A.~Jacobson, L.~Kavan, and O.~Sorkine-Hornung}, {\em Robust inside-outside
+  segmentation using generalized winding numbers}, ACM Transactions on
+  Graphics, 32 (2013), pp.~33:1--33:12,
+  \url{https://doi.org/10.1145/2461912.2461916}.
+
+\bibitem{Jakob2019Parallel}
+{\sc J.~Jakob, C.~Buchenau, and M.~Guthe}, {\em Parallel globally consistent
+  normal orientation of raw unorganized point clouds}, Computer Graphics Forum,
+  38 (2019), pp.~163--173, \url{https://doi.org/10.1111/cgf.13797}.
+
+\bibitem{Kazhdan2006Poisson}
+{\sc M.~Kazhdan, M.~Bolitho, and H.~Hoppe}, {\em {Poisson} surface
+  reconstruction}, in Proceedings of the Fourth Eurographics Symposium on
+  Geometry Processing, 2006, pp.~61--70,
+  \url{https://hhoppe.com/poissonrecon.pdf}.
+
+\bibitem{ScreenedPoisson2013}
+{\sc M.~Kazhdan and H.~Hoppe}, {\em Screened {Poisson} surface reconstruction},
+  ACM Transactions on Graphics, 32 (2013), pp.~29:1--29:13,
+  \url{https://doi.org/10.1145/2487228.2487237}.
+
+\bibitem{Koch2019ABC}
+{\sc S.~Koch, A.~Matveev, Z.~Jiang, F.~Williams, A.~Artemov, E.~Burnaev,
+  M.~Alexa, D.~Zorin, and D.~Panozzo}, {\em {ABC}: A big {CAD} model dataset
+  for geometric deep learning}, in Proceedings of the IEEE/CVF Conference on
+  Computer Vision and Pattern Recognition, 2019, pp.~9601--9611,
+  \url{https://openaccess.thecvf.com/content_CVPR_2019/html/Koch_ABC_A_Big_CAD_Model_Dataset_for_Geometric_Deep_Learning_CVPR_2019_paper.html}.
+
+\bibitem{Law2026CreaseNormals}
+{\sc H.~Law and S.~H. Kang}, {\em Crease-aware normal vectors from unstructured
+  point clouds}, Journal of Mathematical Imaging and Vision, 68 (2026), 37
+  (17~pages), \url{https://doi.org/10.1007/s10851-026-01318-5}.
+
+\bibitem{Liang2013ConvexSurface}
+{\sc J.~Liang, F.~Park, and H.~Zhao}, {\em Robust and efficient implicit
+  surface reconstruction for point clouds based on convexified image
+  segmentation}, Journal of Scientific Computing, 54 (2013), pp.~577--602,
+  \url{https://doi.org/10.1007/s10915-012-9674-8}.
+
+\bibitem{Lin2024WNNC}
+{\sc S.~Lin, Z.~Shi, and Y.~Liu}, {\em Fast and globally consistent normal
+  orientation based on the winding number normal consistency}, ACM Transactions
+  on Graphics, 43 (2024), pp.~189:1--189:19,
+  \url{https://doi.org/10.1145/3687895}.
+
+\bibitem{Lin2022}
+{\sc S.~Lin, D.~Xiao, Z.~Shi, and B.~Wang}, {\em Surface reconstruction from
+  point clouds without normals by parametrizing the {Gauss} formula}, ACM
+  Transactions on Graphics, 42 (2023), pp.~14:1--14:19,
+  \url{https://doi.org/10.1145/3554730}.
+
+\bibitem{Liu2026PCASurface}
+{\sc H.~Liu}, {\em A {PCA} based model for surface reconstruction from
+  incomplete point clouds}, SIAM Journal on Imaging Sciences, 19 (2026),
+  pp.~1--34, \url{https://doi.org/10.1137/24M1716495}.
+
+\bibitem{Ma2025AGR}
+{\sc Y.~Ma, J.~Shen, Y.~Meng, D.~Xiao, Z.~Shi, and B.~Wang}, {\em Anisotropic
+  {Gauss} reconstruction and global orientation with octree-based
+  acceleration}, Computer Graphics Forum, 44 (2025), p.~e70199,
+  \url{https://doi.org/10.1111/cgf.70199}.
+
+\bibitem{Ma2025CAGR}
+{\sc Y.~Ma, D.~Xiao, Z.~Shi, and B.~Wang}, {\em Convection augmented {Gauss}
+  reconstruction for unoriented point clouds}, ACM Transactions on Graphics, 44
+  (2025), pp.~173:1--173:18, \url{https://doi.org/10.1145/3750723}.
+
+\bibitem{McLean2000}
+{\sc W.~McLean}, {\em Strongly Elliptic Systems and Boundary Integral
+  Equations}, Cambridge University Press, 2000.
+
+\bibitem{Metzer2021Dipole}
+{\sc G.~Metzer, R.~Hanocka, D.~Zorin, R.~Giryes, D.~Panozzo, and D.~Cohen-Or},
+  {\em Orienting point clouds with dipole propagation}, ACM Transactions on
+  Graphics, 40 (2021), pp.~165:1--165:14,
+  \url{https://doi.org/10.1145/3450626.3459835}.
+
+\bibitem{PaigeSaunders1982}
+{\sc C.~C. Paige and M.~A. Saunders}, {\em {LSQR}: An algorithm for sparse
+  linear equations and sparse least squares}, ACM Transactions on Mathematical
+  Software, 8 (1982), pp.~43--71, \url{https://doi.org/10.1145/355984.355989}.
+
+\bibitem{Peng2021SAP}
+{\sc S.~Peng, C.~Jiang, Y.~Liao, M.~Niemeyer, M.~Pollefeys, and A.~Geiger},
+  {\em Shape as points: A differentiable {Poisson} solver}, in Advances in
+  Neural Information Processing Systems, vol.~34, 2021,
+  \url{https://pengsongyou.github.io/sap}.
+
+\bibitem{Wang2021Threshold}
+{\sc D.~Wang}, {\em An efficient iterative method for reconstructing surface
+  from point clouds}, Journal of Scientific Computing, 87 (2021), 38
+  (21~pages), \url{https://doi.org/10.1007/s10915-021-01457-4}.
+
+\bibitem{Wang2026Electrostatic}
+{\sc Z.~Wang, L.~Ma, G.~Wei, J.~Li, and Y.~Zhou}, {\em An electrostatic
+  field-driven method for point cloud normal orientation}, Computer Graphics
+  Forum,  (2026), p.~e70604, \url{https://doi.org/10.1111/cgf.70604}.
+\newblock Published online November 13, 2026.
+
+\bibitem{Wu2026}
+{\sc Z.~Wu, D.~Xiao, and R.~Chen}, {\em Surface reconstruction from unoriented
+  points via {Green}'s 3rd identity}, in ACM SIGGRAPH 2026 Conference Papers,
+  New York, NY, USA, 2026, Association for Computing Machinery,
+  pp.~110:1--110:10, \url{https://doi.org/10.1145/3799902.3811154}.
+
+\bibitem{Xu2023GCNO}
+{\sc R.~Xu, Z.~Dou, N.~Wang, S.~Xin, S.~Chen, M.~Jiang, X.~Guo, W.~Wang, and
+  C.~Tu}, {\em Globally consistent normal orientation for point clouds by
+  regularizing the winding-number field}, ACM Transactions on Graphics, 42
+  (2023), pp.~111:1--111:15, \url{https://doi.org/10.1145/3592129},
+  \url{https://arxiv.org/abs/2304.11605}.
+
+\bibitem{Zhao2000Variational}
+{\sc H.-K. Zhao, S.~Osher, B.~Merriman, and M.~Kang}, {\em Implicit and
+  nonparametric shape reconstruction from unorganized data using a variational
+  level set method}, Computer Vision and Image Understanding, 80 (2000),
+  pp.~295--314, \url{https://doi.org/10.1006/cviu.2000.0875}.
+
+\bibitem{Zhou2016Thingi10K}
+{\sc Q.~Zhou and A.~Jacobson}, {\em {Thingi10K}: A dataset of 10,000
+  {3D}-printing models}, 2016, \url{https://doi.org/10.48550/arXiv.1605.04797},
+  \url{https://arxiv.org/abs/1605.04797v2},
+  \url{https://arxiv.org/abs/1605.04797}.
+
+\end{thebibliography}

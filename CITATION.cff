@@ -10,9 +10,10 @@ authors:
     given-names: Zuoqiang
 preferred-citation:
   type: unpublished
-  title: "Green Reciprocity for Normal Orientation: Modeling, Identifiability, and Stability"
+  title: "Green Reciprocity for Normal Orientation"
   authors:
     - family-names: Shi
       given-names: Zuoqiang
   year: 2026
-  notes: "Manuscript; no publication DOI is assigned in this release."
+  url: "https://github.com/shizqi/Green-reciprocal/blob/main/paper/arxiv/GR_arXiv.pdf"
+  notes: "Manuscript prepared for arXiv submission. No arXiv identifier or publication DOI is assigned."

@@ -4,4 +4,4 @@ recursive-include examples *.py
 recursive-include scripts *.py
 recursive-include benchmarks *.csv *.json
 recursive-include tests *.py
-recursive-include paper *.md *.json *.pdf *.tex *.bib *.cls *.bst *.zip
+recursive-include paper *.md *.json *.pdf *.tex *.bib *.bbl *.cls *.bst *.zip *.txt SHA256SUMS
